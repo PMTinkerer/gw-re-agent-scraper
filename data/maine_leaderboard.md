@@ -1,6 +1,6 @@
 # Maine MLS Agent Leaderboard -- Southern Coastal Maine
-_Generated: 2026-11-30 11:41 UTC | Source: MaineListings.com (MREIS MLS) | Date range: 2011-02-23 to 2026-11-25_
-_Enriched: 17,257 / 17,312 closed transactions | Listing agent: 17,312 | Buyer agent: 17,250_
+_Generated: 2026-12-01 16:06 UTC | Source: MaineListings.com (MREIS MLS) | Date range: 2011-02-23 to 2026-11-25_
+_Enriched: 17,258 / 17,313 closed transactions | Listing agent: 17,313 | Buyer agent: 17,250_
 
 > Unique to MLS data: every transaction includes both listing and buyer agent, so buyer-side performance is visible.
 
@@ -240,9 +240,9 @@ _Office branches kept separate (branches compete with each other)._
 
 ## Data Summary
 
-- **Total closed transactions discovered:** 17,312
-- **Successfully enriched:** 17,257
-- **With listing agent:** 17,312
+- **Total closed transactions discovered:** 17,313
+- **Successfully enriched:** 17,258
+- **With listing agent:** 17,313
 - **With buyer agent:** 17,250
 - **Date range:** 2011-02-23 to 2026-11-25
 - **Per-town breakdown:**
@@ -250,7 +250,7 @@ _Office branches kept separate (branches compete with each other)._
   - Kennebunk: 1,996 sales
   - Saco: 1,930 sales
   - York: 1,895 sales
-  - Wells: 1,885 sales
+  - Wells: 1,886 sales
   - Old Orchard Beach: 1,877 sales
   - Kittery: 1,847 sales
   - Biddeford: 1,585 sales
