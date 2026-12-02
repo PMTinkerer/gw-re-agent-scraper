@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-01T11:23:18.849088+00:00",
+  "generated_at": "2026-12-02T11:20:17.641905+00:00",
   "min_list_price": 1000000,
   "open_houses": [
+    {
+      "address": "63 North Street",
+      "card_open_house_text": [
+        "Open House: Sat. 11:00am-1:00pm"
+      ],
+      "city": "Kennebunkport",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/63-north-street-kennebunkport-me-04046/844255167",
+      "list_price": 3100000,
+      "listing_id": "844255167",
+      "listing_office": "Pack Maynard and Associates",
+      "windows": [
+        {
+          "end": "2026-12-05T18:00:00+00:00",
+          "start": "2026-12-05T16:00:00+00:00",
+          "type": "Public"
+        },
+        {
+          "end": "2026-12-06T20:00:00+00:00",
+          "start": "2026-12-06T18:00:00+00:00",
+          "type": "Public"
+        }
+      ]
+    },
+    {
+      "address": "7 Christensen Lane",
+      "card_open_house_text": [
+        "Open House: Sat. 1:00pm-2:30pm"
+      ],
+      "city": "Kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/7-christensen-lane-kennebunk-me-04043/828750370",
+      "list_price": 2979000,
+      "listing_id": "828750370",
+      "listing_office": "Pack Maynard and Associates",
+      "windows": []
+    },
     {
       "address": "10 Morning Walk Lane",
       "card_open_house_text": [
@@ -12,18 +47,19 @@
       "list_price": 2499000,
       "listing_id": "790806437",
       "listing_office": "Portside Real Estate Group",
-      "windows": [
-        {
-          "end": "2026-12-05T18:00:00+00:00",
-          "start": "2026-12-05T16:00:00+00:00",
-          "type": "Public"
-        },
-        {
-          "end": "2026-12-06T18:00:00+00:00",
-          "start": "2026-12-06T16:00:00+00:00",
-          "type": "Public"
-        }
-      ]
+      "windows": []
+    },
+    {
+      "address": "16 Tall Pines Way",
+      "card_open_house_text": [
+        "Open House: Sun. 11:00am-1:00pm"
+      ],
+      "city": "York",
+      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/16-tall-pines-way-york-me-03909/844688677",
+      "list_price": 1495000,
+      "listing_id": "844688677",
+      "listing_office": "The Aland Realty Group",
+      "windows": []
     },
     {
       "address": "7 Harbor Woods, #7",
@@ -74,7 +110,7 @@
       "windows": []
     }
   ],
-  "run_id": "46626117384-1",
+  "run_id": "46860680463-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
@@ -83,11 +119,11 @@
       "status": "complete"
     },
     "Kennebunk": {
-      "count": 1,
+      "count": 2,
       "status": "complete"
     },
     "Kennebunkport": {
-      "count": 0,
+      "count": 1,
       "status": "complete"
     },
     "Kittery": {
@@ -115,7 +151,7 @@
       "status": "complete"
     },
     "York": {
-      "count": 4,
+      "count": 5,
       "status": "complete"
     }
   }
