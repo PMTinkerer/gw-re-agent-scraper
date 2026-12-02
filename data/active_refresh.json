@@ -82,7 +82,6 @@
     "1659075",
     "1659076",
     "1659078",
-    "1659116",
     "1659388",
     "1659449",
     "1659566",
@@ -93,7 +92,9 @@
     "1660886",
     "1661021",
     "1661089",
+    "1661131",
     "1661661",
+    "1661761",
     "1662053",
     "1662055",
     "1662718",
@@ -117,10 +118,7 @@
     "1664396",
     "1664574",
     "1664910",
-    "1664994",
-    "1664999",
     "1665024",
-    "1665042",
     "1665044",
     "1665046",
     "1665170",
@@ -174,12 +172,15 @@
     "1669547",
     "1669608",
     "1669623",
-    "1669740",
     "1669795",
     "1669805",
     "1670061",
     "1670074",
     "1670198",
+    "1670237",
+    "1670248",
+    "1670249",
+    "1670254",
     "1670272",
     "1670330",
     "1670387",
@@ -272,7 +273,6 @@
     "1676042",
     "1676058",
     "1676087",
-    "1676103",
     "1676216",
     "1676234",
     "1676236",
@@ -344,7 +344,6 @@
     "1678490",
     "1678492",
     "1678581",
-    "1678603",
     "1678733",
     "1678744",
     "1678754",
@@ -488,6 +487,7 @@
     "1682736",
     "1682773",
     "1682778",
+    "1682813",
     "1682814",
     "1682877",
     "1682890",
@@ -521,7 +521,6 @@
     "1683371",
     "1683408",
     "1683437",
-    "1683486",
     "1683489",
     "1683501",
     "1683520",
@@ -535,6 +534,7 @@
     "1683676",
     "1683678",
     "1683696",
+    "1683697",
     "1683704",
     "1683705",
     "1683721",
@@ -555,7 +555,6 @@
     "1684070",
     "1684083",
     "1684088",
-    "1684228",
     "1684235",
     "1684241",
     "1684258",
@@ -672,7 +671,6 @@
     "1686427",
     "1686446",
     "1686447",
-    "1686453",
     "1686518",
     "1686543",
     "1686573",
@@ -706,7 +704,6 @@
     "1686874",
     "1686878",
     "1686938",
-    "1686965",
     "1687042",
     "1687063",
     "1687135",
@@ -716,7 +713,6 @@
     "1687219",
     "1687248",
     "1687255",
-    "1687295",
     "1687307",
     "1687353",
     "1687356",
@@ -762,6 +758,7 @@
     "1688174",
     "1688175",
     "1688177",
+    "1688193",
     "1688194",
     "1688249",
     "1688273",
@@ -795,13 +792,11 @@
     "1688624",
     "1688626",
     "1688697",
-    "1688703",
     "1688715",
     "1688716",
     "1688726",
     "1688741",
     "1688805",
-    "1688806",
     "1688809",
     "1688874",
     "1688921",
@@ -809,22 +804,27 @@
     "1688937",
     "1688943",
     "1688966",
-    "1688980"
+    "1688980",
+    "1688992",
+    "1689006",
+    "1689029",
+    "1689036",
+    "1689059"
   ],
   "complete": true,
-  "completed_at": "2026-12-01T11:23:12.377474+00:00",
-  "database_sha256": "f11d0f2b4d3a5c34841eb4f054470002dd83b14ffba3a54400af8e3583a08e69",
+  "completed_at": "2026-12-02T11:20:10.730318+00:00",
+  "database_sha256": "f756067bf84ee3de9a9308182962fca2cf42f8a6814928ff911ef3e201db26ab",
   "discovery_requests": {
-    "biddeford": 18,
+    "biddeford": 16,
     "kennebunk": 14,
     "kennebunkport": 8,
     "kittery": 8,
     "ogunquit": 6,
-    "old orchard beach": 16,
-    "saco": 10,
+    "old orchard beach": 18,
+    "saco": 8,
     "scarborough": 10,
     "wells": 28,
-    "york": 16
+    "york": 14
   },
   "inactive": [
     {
@@ -109967,7 +109967,7 @@
       "city": "kittery",
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/429-us-1-kittery-me-03904/571536647",
       "mls_number": "1608046",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -110919,7 +110919,7 @@
       "city": "kittery",
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03905/10376/12-washburn-farm-lane-3-kittery-me-03905/579917597",
       "mls_number": "1610263",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -114511,7 +114511,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/84-county-road-scarborough-me-04074/597550414",
       "mls_number": "1616760",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -122263,7 +122263,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/3-mckenney-lane-kennebunkport-me-04046/622277182",
       "mls_number": "1632058",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -125503,7 +125503,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/29-31-haigis-parkway-scarborough-me-04074/637251379",
       "mls_number": "1639165",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -126679,7 +126679,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/68-jones-creek-drive-scarborough-me-04074/643757999",
       "mls_number": "1641939",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -128847,7 +128847,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/3-walker-drive-101-saco-me-04072/688965520",
       "mls_number": "1649444",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -128855,7 +128855,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/3-walker-drive-101-saco-me-04072/688965521",
       "mls_number": "1649445",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -129559,7 +129559,7 @@
       "city": "kittery",
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/19-aspen-circle-kittery-me-03904/708816419",
       "mls_number": "1651150",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -129743,7 +129743,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/1-cleaves-street-304-old-orchard-beach-me-04064/713290316",
       "mls_number": "1651569",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -130351,7 +130351,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/1-seacoast-lane-126-old-orchard-beach-me-04064/732843948",
       "mls_number": "1652943",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -130431,7 +130431,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/8-tyler-brook-road-kennebunkport-me-04046/733304461",
       "mls_number": "1653075",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -130887,7 +130887,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/1373-post-road-10-a-wells-me-04090/736303827",
       "mls_number": "1653966",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -131191,7 +131191,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/20-stone-road-kennebunkport-me-04046/738006032",
       "mls_number": "1654435",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -131759,7 +131759,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/6-8-avenue-three-6-8-scarborough-me-04074/741787745",
       "mls_number": "1655356",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -131919,7 +131919,7 @@
       "city": "ogunquit",
       "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/718-main-street-a3-ogunquit-me-03907/743164613",
       "mls_number": "1655520",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132663,7 +132663,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/265-webber-hill-road-kennebunk-me-04043/746847251",
       "mls_number": "1656906",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132767,7 +132767,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/34-oceana-avenue-old-orchard-beach-me-04064/746954808",
       "mls_number": "1657006",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132775,7 +132775,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/9-summer-street-kennebunk-me-04043/746977527",
       "mls_number": "1657018",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132855,7 +132855,7 @@
       "city": "kittery",
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/14-colony-way-kittery-me-03904/747225477",
       "mls_number": "1657108",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132879,7 +132879,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/4-willow-avenue-old-orchard-beach-me-04064/747267370",
       "mls_number": "1657145",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132903,7 +132903,7 @@
       "city": "kittery",
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/53-sandalwood-circle-kittery-me-03904/747296107",
       "mls_number": "1657177",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133151,7 +133151,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/60-north-street-saco-me-04072/748452257",
       "mls_number": "1657648",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133159,7 +133159,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/60-north-street-saco-me-04072/748452256",
       "mls_number": "1657649",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133167,7 +133167,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/60-north-street-saco-me-04072/748455930",
       "mls_number": "1657651",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133295,7 +133295,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/5-carll-avenue-old-orchard-beach-me-04064/748912411",
       "mls_number": "1657860",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133575,7 +133575,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/15-thunder-road-saco-me-04072/749283580",
       "mls_number": "1658106",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133959,7 +133959,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/37-cullen-trail-old-orchard-beach-me-04064/751819468",
       "mls_number": "1658801",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -134076,6 +134076,14 @@
       "status": "Closed"
     },
     {
+      "city": "wells",
+      "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/1801-post-road-154-wells-me-04090/752369488",
+      "mls_number": "1659116",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03902/10376/1-cove-road-york-me-03902/752375282",
       "mls_number": "1659121",
@@ -134087,7 +134095,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/1413-post-road-63-wells-me-04090/752390088",
       "mls_number": "1659129",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -134111,7 +134119,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/11-smithwheel-road-17-old-orchard-beach-me-04064/752421949",
       "mls_number": "1659155",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -134271,7 +134279,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/7-oregon-avenue-499-old-orchard-beach-me-04064/753073316",
       "mls_number": "1659403",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -134535,7 +134543,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/4-ephraim-tyler-way-4-kennebunk-me-04043/753779334",
       "mls_number": "1659844",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -134703,7 +134711,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/1-seacoast-lane-80-old-orchard-beach-me-04064/753959609",
       "mls_number": "1660007",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -135205,14 +135213,6 @@
     },
     {
       "city": "wells",
-      "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/1373-post-road-8d-wells-me-04090/755725822",
-      "mls_number": "1661131",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
-      "reason": "absent_from_complete_active_search_status_unresolved",
-      "status": "Unverified"
-    },
-    {
-      "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/155-laudholm-farm-road-wells-me-04090/755728129",
       "mls_number": "1661132",
       "observed_at": "2026-05-08T12:53:55.875944+00:00",
@@ -135653,14 +135653,6 @@
     },
     {
       "city": "kennebunk",
-      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/6-old-port-road-kennebunk-me-04043/757742843",
-      "mls_number": "1661761",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
-      "reason": "absent_from_complete_active_search_status_unresolved",
-      "status": "Unverified"
-    },
-    {
-      "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/3-evergreen-avenue-kennebunk-me-04043/757757112",
       "mls_number": "1661775",
       "observed_at": "2026-07-20T13:26:57.776146+00:00",
@@ -135735,7 +135727,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/lot-5-creekside-court-5-kennebunk-me-04043/757813276",
       "mls_number": "1661825",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136071,7 +136063,7 @@
       "city": "ogunquit",
       "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/22-batchelder-road-ogunquit-me-03907/758479398",
       "mls_number": "1662218",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136095,7 +136087,7 @@
       "city": "ogunquit",
       "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/38-batchelder-road-ogunquit-me-03907/758519473",
       "mls_number": "1662250",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137023,7 +137015,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/12-silverbrook-drive-old-orchard-beach-me-04064/761858832",
       "mls_number": "1663946",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137127,7 +137119,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/33-massacre-lane-scarborough-me-04074/762182316",
       "mls_number": "1664131",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137455,7 +137447,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/40-11th-street-old-orchard-beach-me-04064/763337962",
       "mls_number": "1664721",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137613,6 +137605,22 @@
     },
     {
       "city": "york",
+      "detail_url": "https://mainelistings.com/listings/ME/York/03902/10376/1327-us-1-york-me-03902/764025403",
+      "mls_number": "1664994",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
+      "city": "york",
+      "detail_url": "https://mainelistings.com/listings/ME/York/03902/10376/1327-us-1-york-me-03902/764027894",
+      "mls_number": "1664999",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
+      "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/13-wavecrest-drive-york-me-03909/764055037",
       "mls_number": "1665011",
       "observed_at": "2026-06-02T15:42:27.493899+00:00",
@@ -137650,6 +137658,14 @@
       "observed_at": "2026-06-03T16:02:24.574479+00:00",
       "reason": "previously_recorded_inactive_status",
       "status": "Closed"
+    },
+    {
+      "city": "saco",
+      "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/131-beach-street-saco-me-04072/764197820",
+      "mls_number": "1665042",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "kittery",
@@ -137927,7 +137943,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/100-anna-robert-circle-wells-me-04090/765759078",
       "mls_number": "1665557",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -138543,7 +138559,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/15-ross-road-kennebunk-me-04043/770146777",
       "mls_number": "1666711",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -138935,7 +138951,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/113-libby-lane-wells-me-04090/771404967",
       "mls_number": "1667444",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -139103,7 +139119,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/207-e-grand-avenue-c2-old-orchard-beach-me-04064/772027756",
       "mls_number": "1667863",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -139143,7 +139159,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/21-trinity-way-21-old-orchard-beach-me-04064/772068771",
       "mls_number": "1667903",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -139511,7 +139527,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/9-fen-way-kennebunk-me-04043/773487862",
       "mls_number": "1668684",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -139543,7 +139559,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/1-seacoast-lane-53-old-orchard-beach-me-04064/773527777",
       "mls_number": "1668735",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -139964,6 +139980,14 @@
       "status": "Unverified"
     },
     {
+      "city": "old orchard beach",
+      "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/5-kinney-avenue-103-old-orchard-beach-me-04064/775342081",
+      "mls_number": "1669740",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-18-501-biddeford-me-04005/775349473",
       "mls_number": "1669753",
@@ -140119,7 +140143,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/88-york-street-york-me-03909/775739843",
       "mls_number": "1670003",
-      "observed_at": "2026-11-24T10:17:46.595180+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140127,7 +140151,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/88-york-street-york-me-03909/775742907",
       "mls_number": "1670005",
-      "observed_at": "2026-11-24T10:17:46.595180+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140213,14 +140237,6 @@
     },
     {
       "city": "old orchard beach",
-      "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/4-overlook-drive-2-old-orchard-beach-me-04064/776046631",
-      "mls_number": "1670237",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
-      "reason": "absent_from_complete_active_search_status_unresolved",
-      "status": "Unverified"
-    },
-    {
-      "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/5-overlook-drive-6-old-orchard-beach-me-04064/776059441",
       "mls_number": "1670243",
       "observed_at": "2026-07-04T12:45:13.389177+00:00",
@@ -140237,35 +140253,11 @@
     },
     {
       "city": "old orchard beach",
-      "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/3-overlook-drive-5-old-orchard-beach-me-04064/776072440",
-      "mls_number": "1670248",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
-      "reason": "absent_from_complete_active_search_status_unresolved",
-      "status": "Unverified"
-    },
-    {
-      "city": "old orchard beach",
-      "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/26-salt-point-drive-25-old-orchard-beach-me-04064/776076944",
-      "mls_number": "1670249",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
-      "reason": "absent_from_complete_active_search_status_unresolved",
-      "status": "Unverified"
-    },
-    {
-      "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/24-salt-point-drive-24-old-orchard-beach-me-04064/776080008",
       "mls_number": "1670251",
       "observed_at": "2026-07-04T12:45:13.391494+00:00",
       "reason": "previously_recorded_inactive_status",
       "status": "Withdrawn"
-    },
-    {
-      "city": "old orchard beach",
-      "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/21-salt-point-drive-18-old-orchard-beach-me-04064/776082160",
-      "mls_number": "1670254",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
-      "reason": "absent_from_complete_active_search_status_unresolved",
-      "status": "Unverified"
     },
     {
       "city": "york",
@@ -140295,7 +140287,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/20-lewis-avenue-old-orchard-beach-me-04064/776379420",
       "mls_number": "1670346",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140423,7 +140415,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/129-portland-avenue-31-old-orchard-beach-me-04064/776913531",
       "mls_number": "1670716",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140551,7 +140543,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/27-sycamore-lane-1-kennebunk-me-04043/777444078",
       "mls_number": "1670984",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140639,7 +140631,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/25-evergreen-avenue-old-orchard-beach-me-04064/777564751",
       "mls_number": "1671099",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140663,7 +140655,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/9-benjamin-hubbard-lane-9-kennebunk-me-04043/777685014",
       "mls_number": "1671135",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140871,7 +140863,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/14-creekside-court-12-kennebunk-me-04043/778913456",
       "mls_number": "1671586",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140943,7 +140935,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/669-kings-highway-kennebunkport-me-04046/779414020",
       "mls_number": "1671727",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141039,7 +141031,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/170-east-grand-avenue-1-old-orchard-beach-me-04064/779795999",
       "mls_number": "1672040",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141167,7 +141159,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/2-poets-lane-kennebunkport-me-04046/780569107",
       "mls_number": "1672420",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141191,7 +141183,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/27-go-camping-way-237-old-orchard-beach-me-04064/781001691",
       "mls_number": "1672505",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141263,7 +141255,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/120-bears-den-road-24e-wells-me-04090/781395905",
       "mls_number": "1672665",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141455,7 +141447,7 @@
       "city": "ogunquit",
       "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/17-eastwind-lane-ogunquit-me-03907/782176090",
       "mls_number": "1673040",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141511,7 +141503,7 @@
       "city": "ogunquit",
       "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/24-ho-hum-hill-ogunquit-me-03907/782530676",
       "mls_number": "1673190",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141583,7 +141575,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/16-boundary-way-kennebunk-me-04043/782869834",
       "mls_number": "1673320",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141663,7 +141655,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/5-dogwood-circle-kennebunk-me-04043/783029451",
       "mls_number": "1673452",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141671,7 +141663,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/3-dogwood-circle-kennebunk-me-04043/783029450",
       "mls_number": "1673453",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141679,7 +141671,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/2-dogwood-circle-kennebunk-me-04043/783114667",
       "mls_number": "1673469",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141919,7 +141911,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/lot-5-b-new-county-road-102-saco-me-04072/784507794",
       "mls_number": "1673907",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141927,7 +141919,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/lot-5-b-new-county-road-102-saco-me-04072/784518228",
       "mls_number": "1673917",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142095,7 +142087,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/12-summer-winds-drive-12-old-orchard-beach-me-04064/785275906",
       "mls_number": "1674248",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142367,7 +142359,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/5-blaine-street-101-saco-me-04072/787056261",
       "mls_number": "1674797",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142383,7 +142375,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/284-bradley-street-3-saco-me-04072/787201705",
       "mls_number": "1674866",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142567,7 +142559,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/2-schooner-way-old-orchard-beach-me-04064/787978166",
       "mls_number": "1675238",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142775,7 +142767,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/3-hardwood-lane-kennebunk-me-04043/789455607",
       "mls_number": "1675820",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142887,7 +142879,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/15-leighton-farm-road-scarborough-me-04074/789887822",
       "mls_number": "1676011",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142903,7 +142895,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/3-roaring-rock-road-0-saco-me-04072/789945913",
       "mls_number": "1676065",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142946,6 +142938,14 @@
       "observed_at": "2026-08-14T11:47:16.844104+00:00",
       "reason": "previously_recorded_inactive_status",
       "status": "Closed"
+    },
+    {
+      "city": "saco",
+      "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/1-ura-street-saco-me-04072/789996210",
+      "mls_number": "1676103",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "kittery",
@@ -143055,7 +143055,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/5-marsh-bend-drive-scarborough-me-04074/791069384",
       "mls_number": "1676453",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143103,7 +143103,7 @@
       "city": "kittery",
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/42-state-road-203-kittery-me-03904/791326478",
       "mls_number": "1676516",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143327,7 +143327,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/129-portland-avenue-55-old-orchard-beach-me-04064/792533571",
       "mls_number": "1677008",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143367,7 +143367,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/64-ocean-park-road-2-saco-me-04072/792933152",
       "mls_number": "1677185",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143447,7 +143447,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/91-running-hill-road-scarborough-me-04074/793498517",
       "mls_number": "1677370",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143455,7 +143455,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/7-christensen-lane-kennebunk-me-04043/793707234",
       "mls_number": "1677418",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143583,7 +143583,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/2-sullivan-lane-saco-me-04072/795308537",
       "mls_number": "1677855",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143783,7 +143783,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/12-bellevue-avenue-kennebunkport-me-04046/796825745",
       "mls_number": "1678300",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143914,6 +143914,14 @@
       "observed_at": "2026-09-01T12:42:21.258626+00:00",
       "reason": "previously_recorded_inactive_status",
       "status": "Closed"
+    },
+    {
+      "city": "wells",
+      "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/48-howard-avenue-wells-me-04090/797975860",
+      "mls_number": "1678603",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "old orchard beach",
@@ -144159,7 +144167,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/18-union-avenue-old-orchard-beach-me-04064/799578143",
       "mls_number": "1679358",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144399,7 +144407,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/1126-coles-hill-road-wells-me-04090/801830651",
       "mls_number": "1679972",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144487,7 +144495,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/29-agatha-james-drive-29-kennebunk-me-04043/802076576",
       "mls_number": "1680112",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144559,7 +144567,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/5-iris-drive-scarborough-me-04074/803117164",
       "mls_number": "1680338",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144727,7 +144735,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/1373-post-road-13f-wells-me-04090/804696238",
       "mls_number": "1680761",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144735,7 +144743,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/8-landing-drive-8-kennebunk-me-04043/804812465",
       "mls_number": "1680769",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144815,7 +144823,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/lot-2-webber-hill-road-kennebunk-me-04043/805229966",
       "mls_number": "1680937",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144823,7 +144831,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/lot-3-webber-hill-road-kennebunk-me-04043/805234783",
       "mls_number": "1680938",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144831,7 +144839,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/lot-1-webber-hill-road-kennebunk-me-04043/805239094",
       "mls_number": "1680941",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144855,7 +144863,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/28-seacliff-avenue-old-orchard-beach-me-04064/805422231",
       "mls_number": "1680976",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144863,7 +144871,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/28-seacliff-avenue-old-orchard-beach-me-04064/805427503",
       "mls_number": "1680978",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145015,7 +145023,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/2-seal-rock-drive-scarborough-me-04074/807239604",
       "mls_number": "1681481",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145023,7 +145031,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/5-lary-falls-drive-scarborough-me-04074/807293683",
       "mls_number": "1681497",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145039,7 +145047,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/7-creekside-court-4-kennebunk-me-04043/807617449",
       "mls_number": "1681574",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145063,7 +145071,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/14-nottingham-court-39-kennebunk-me-04043/807715783",
       "mls_number": "1681615",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145087,7 +145095,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/77-two-rod-road-scarborough-me-04074/808056045",
       "mls_number": "1681662",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145119,7 +145127,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/63-factory-pasture-lane-kennebunk-me-04043/808160684",
       "mls_number": "1681720",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145175,7 +145183,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/22-kingsbury-lane-kennebunk-me-04043/808711019",
       "mls_number": "1681894",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145572,14 +145580,6 @@
       "status": "Pending"
     },
     {
-      "city": "wells",
-      "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/1451-tatnic-road-wells-me-04090/812676479",
-      "mls_number": "1682813",
-      "observed_at": "2026-10-08T10:29:37.333833+00:00",
-      "reason": "absent_from_complete_active_search_status_confirmed",
-      "status": "Pending"
-    },
-    {
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03902/10376/2-garrison-point-york-me-03902/812829140",
       "mls_number": "1682853",
@@ -145647,7 +145647,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/88-cape-neddick-road-york-me-03909/813357013",
       "mls_number": "1682932",
-      "observed_at": "2026-11-24T10:17:46.595180+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145804,6 +145804,14 @@
       "status": "Closed"
     },
     {
+      "city": "biddeford",
+      "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/7-jordan-drive-biddeford-me-04005/817155783",
+      "mls_number": "1683486",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
       "city": "kittery",
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/9-badgers-island-w-1-kittery-me-03904/817216112",
       "mls_number": "1683519",
@@ -145890,14 +145898,6 @@
       "observed_at": "2026-10-23T10:25:28.353924+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Closed"
-    },
-    {
-      "city": "wells",
-      "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/693-meetinghouse-road-wells-me-04090/818566775",
-      "mls_number": "1683697",
-      "observed_at": "2026-10-26T10:29:33.776293+00:00",
-      "reason": "observed_in_complete_active_search",
-      "status": "Pending"
     },
     {
       "city": "york",
@@ -146092,6 +146092,14 @@
       "status": "Pending"
     },
     {
+      "city": "kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/15-ross-road-kennebunk-me-04043/822238281",
+      "mls_number": "1684228",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03902/10376/3-sylvan-circuit-york-me-03902/822268540",
       "mls_number": "1684236",
@@ -146143,7 +146151,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/265-webber-hill-road-kennebunk-me-04043/822393877",
       "mls_number": "1684296",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146279,7 +146287,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/7-ebs-cove-lane-kennebunkport-me-04046/824946546",
       "mls_number": "1684737",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146335,7 +146343,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/114-furbish-road-2-wells-me-04090/826135137",
       "mls_number": "1685066",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146599,7 +146607,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/23-granite-street-biddeford-me-04005/831922469",
       "mls_number": "1686347",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146615,7 +146623,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/41-cascade-road-old-orchard-beach-me-04064/832264149",
       "mls_number": "1686376",
-      "observed_at": "2026-11-25T10:18:55.547878+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146634,6 +146642,14 @@
       "observed_at": "2026-11-16T10:23:03.245762+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Pending"
+    },
+    {
+      "city": "kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/14-higgins-drive-kennebunk-me-04043/833024947",
+      "mls_number": "1686453",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "saco",
@@ -146700,6 +146716,14 @@
       "status": "Pending"
     },
     {
+      "city": "kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/32-landing-drive-32-kennebunk-me-04043/835569422",
+      "mls_number": "1686965",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/6-landlocked-lane-6-scarborough-me-04074/836405772",
       "mls_number": "1687099",
@@ -146736,6 +146760,14 @@
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/9-adams-road-kittery-me-03904/837943116",
       "mls_number": "1687294",
       "observed_at": "2026-11-23T10:18:44.213824+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
+      "city": "biddeford",
+      "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/154-pool-street-biddeford-me-04005/837946902",
+      "mls_number": "1687295",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Pending"
     },
@@ -146842,6 +146874,22 @@
       "observed_at": "2026-12-01T10:24:22.687275+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
+    },
+    {
+      "city": "scarborough",
+      "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/4-heritage-lane-scarborough-me-04074/845105445",
+      "mls_number": "1688703",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
+      "city": "old orchard beach",
+      "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/15-white-pine-avenue-old-orchard-beach-me-04064/845899983",
+      "mls_number": "1688806",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
     },
     {
       "city": "kittery",
@@ -147265,32 +147313,28 @@
     "towns": {
       "biddeford": [
         {
-          "maximum": 284900,
+          "maximum": 345000,
           "minimum": null
         },
         {
-          "maximum": 409000,
-          "minimum": 284901
+          "maximum": 432000,
+          "minimum": 345001
         },
         {
-          "maximum": 450000,
-          "minimum": 409001
+          "maximum": 480000,
+          "minimum": 432001
         },
         {
-          "maximum": 484900,
-          "minimum": 450001
+          "maximum": 595000,
+          "minimum": 480001
         },
         {
-          "maximum": 599000,
-          "minimum": 484901
-        },
-        {
-          "maximum": 659900,
-          "minimum": 599001
+          "maximum": 659000,
+          "minimum": 595001
         },
         {
           "maximum": 869900,
-          "minimum": 659901
+          "minimum": 659001
         },
         {
           "maximum": 1300000,
@@ -147303,28 +147347,28 @@
       ],
       "kennebunk": [
         {
-          "maximum": 385000,
+          "maximum": 399999,
           "minimum": null
         },
         {
-          "maximum": 527000,
-          "minimum": 385001
+          "maximum": 549000,
+          "minimum": 400000
         },
         {
-          "maximum": 637000,
-          "minimum": 527001
+          "maximum": 674900,
+          "minimum": 549001
         },
         {
-          "maximum": 820000,
-          "minimum": 637001
+          "maximum": 845000,
+          "minimum": 674901
         },
         {
-          "maximum": 990000,
-          "minimum": 820001
+          "maximum": 999500,
+          "minimum": 845001
         },
         {
           "maximum": 1709000,
-          "minimum": 990001
+          "minimum": 999501
         },
         {
           "maximum": null,
@@ -147369,42 +147413,46 @@
       ],
       "ogunquit": [
         {
-          "maximum": 979000,
+          "maximum": 999850,
           "minimum": null
         },
         {
-          "maximum": 1300000,
-          "minimum": 979001
+          "maximum": 1399000,
+          "minimum": 999851
         },
         {
           "maximum": null,
-          "minimum": 1300001
+          "minimum": 1399001
         }
       ],
       "old orchard beach": [
         {
-          "maximum": 149900,
+          "maximum": 130000,
           "minimum": null
         },
         {
-          "maximum": 312400,
-          "minimum": 149901
+          "maximum": 299000,
+          "minimum": 130001
         },
         {
-          "maximum": 474900,
-          "minimum": 312401
+          "maximum": 424900,
+          "minimum": 299001
         },
         {
-          "maximum": 525000,
-          "minimum": 474901
+          "maximum": 485000,
+          "minimum": 424901
         },
         {
-          "maximum": 635000,
-          "minimum": 525001
+          "maximum": 550000,
+          "minimum": 485001
+        },
+        {
+          "maximum": 660000,
+          "minimum": 550001
         },
         {
           "maximum": 795000,
-          "minimum": 635001
+          "minimum": 660001
         },
         {
           "maximum": 989000,
@@ -147417,20 +147465,16 @@
       ],
       "saco": [
         {
-          "maximum": 395000,
+          "maximum": 485000,
           "minimum": null
         },
         {
-          "maximum": 489900,
-          "minimum": 395001
-        },
-        {
-          "maximum": 595000,
-          "minimum": 489901
+          "maximum": 585000,
+          "minimum": 485001
         },
         {
           "maximum": 1075000,
-          "minimum": 595001
+          "minimum": 585001
         },
         {
           "maximum": null,
@@ -147461,44 +147505,44 @@
       ],
       "wells": [
         {
-          "maximum": 80000,
+          "maximum": 87500,
           "minimum": null
         },
         {
-          "maximum": 129900,
-          "minimum": 80001
+          "maximum": 140000,
+          "minimum": 87501
         },
         {
-          "maximum": 220000,
-          "minimum": 129901
+          "maximum": 229900,
+          "minimum": 140001
         },
         {
-          "maximum": 310000,
-          "minimum": 220001
+          "maximum": 344000,
+          "minimum": 229901
         },
         {
-          "maximum": 389900,
-          "minimum": 310001
+          "maximum": 398000,
+          "minimum": 344001
         },
         {
-          "maximum": 435900,
-          "minimum": 389901
+          "maximum": 470000,
+          "minimum": 398001
         },
         {
-          "maximum": 549900,
-          "minimum": 435901
+          "maximum": 574900,
+          "minimum": 470001
         },
         {
           "maximum": 649000,
-          "minimum": 549901
+          "minimum": 574901
         },
         {
-          "maximum": 699999,
+          "maximum": 699900,
           "minimum": 649001
         },
         {
           "maximum": 795000,
-          "minimum": 700000
+          "minimum": 699901
         },
         {
           "maximum": 879000,
@@ -147519,20 +147563,16 @@
       ],
       "york": [
         {
-          "maximum": 449800,
+          "maximum": 585000,
           "minimum": null
         },
         {
-          "maximum": 649999,
-          "minimum": 449801
-        },
-        {
-          "maximum": 775000,
-          "minimum": 650000
+          "maximum": 749000,
+          "minimum": 585001
         },
         {
           "maximum": 949000,
-          "minimum": 775001
+          "minimum": 749001
         },
         {
           "maximum": 1200000,
@@ -147553,9 +147593,9 @@
       ]
     }
   },
-  "run_id": "46626117384-1",
+  "run_id": "46860680463-1",
   "schema_version": 1,
-  "started_at": "2026-12-01T10:24:22.687275+00:00",
+  "started_at": "2026-12-02T10:24:05.968382+00:00",
   "towns": [
     "biddeford",
     "kennebunk",
@@ -147572,25 +147612,25 @@
     {
       "detail_url": "https://mainelistings.com/listings/759917817",
       "discovery_town": "old orchard beach",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     },
     {
       "detail_url": "https://mainelistings.com/listings/790443908",
       "discovery_town": "wells",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     },
     {
       "detail_url": "https://mainelistings.com/listings/792603254",
       "discovery_town": "wells",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     },
     {
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/83-ocean-ave-extension-york-me-03909/833954833",
       "discovery_town": "york",
-      "observed_at": "2026-12-01T10:24:22.687275+00:00",
+      "observed_at": "2026-12-02T10:24:05.968382+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     }
   ]
