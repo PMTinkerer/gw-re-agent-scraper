@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:20:17.641905+00:00",
+  "generated_at": "2026-12-03T10:47:25.700046+00:00",
   "min_list_price": 1000000,
   "open_houses": [
     {
@@ -74,6 +74,30 @@
       "windows": []
     },
     {
+      "address": "61 Fletcher Street",
+      "card_open_house_text": [
+        "Open House: Sat. 12:00pm-2:00pm"
+      ],
+      "city": "Kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/61-fletcher-street-kennebunk-me-04043/770559700",
+      "list_price": 1350000,
+      "listing_id": "770559700",
+      "listing_office": "Signature Homes Real Estate Group, LLC",
+      "windows": []
+    },
+    {
+      "address": "61 Fletcher Street",
+      "card_open_house_text": [
+        "Open House: Sat. 12:00pm-2:00pm"
+      ],
+      "city": "Kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/61-fletcher-street-kennebunk-me-04043/773155835",
+      "list_price": 1350000,
+      "listing_id": "773155835",
+      "listing_office": "Signature Homes Real Estate Group, LLC",
+      "windows": []
+    },
+    {
       "address": "6 Harbor Woods, #6",
       "card_open_house_text": [
         "Open House: Sun. 11:00am-1:00pm"
@@ -110,7 +134,7 @@
       "windows": []
     }
   ],
-  "run_id": "46860680463-1",
+  "run_id": "47085703671-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
@@ -119,7 +143,7 @@
       "status": "complete"
     },
     "Kennebunk": {
-      "count": 2,
+      "count": 4,
       "status": "complete"
     },
     "Kennebunkport": {
