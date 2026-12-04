@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-03T10:47:25.700046+00:00",
+  "generated_at": "2026-12-04T10:41:01.337322+00:00",
   "min_list_price": 1000000,
   "open_houses": [
+    {
+      "address": "12 Barrell Lane Extension",
+      "card_open_house_text": [
+        "Open House: Sat. 10:00am-12:00pm"
+      ],
+      "city": "York",
+      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/12-barrell-lane-extension-york-me-03909/812299085",
+      "list_price": 3350000,
+      "listing_id": "812299085",
+      "listing_office": "Anne Erwin Sotheby's International Realty",
+      "windows": []
+    },
     {
       "address": "63 North Street",
       "card_open_house_text": [
@@ -50,6 +62,36 @@
       "windows": []
     },
     {
+      "address": "361 Long Beach Avenue",
+      "card_open_house_text": [
+        "Open House: Sun. 10:00am-12:00pm"
+      ],
+      "city": "York",
+      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/361-long-beach-avenue-york-me-03909/826140203",
+      "list_price": 2495000,
+      "listing_id": "826140203",
+      "listing_office": "Anchor Real Estate",
+      "windows": []
+    },
+    {
+      "address": "2 Main Street, #18-501",
+      "card_open_house_text": [
+        "Open House: Sun. 10:30am-12:00pm"
+      ],
+      "city": "Biddeford",
+      "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-18-501-biddeford-me-04005/813227351",
+      "list_price": 1499000,
+      "listing_id": "813227351",
+      "listing_office": "Portside Real Estate Group",
+      "windows": [
+        {
+          "end": "2026-12-13T17:00:00+00:00",
+          "start": "2026-12-13T15:30:00+00:00",
+          "type": "Public"
+        }
+      ]
+    },
+    {
       "address": "16 Tall Pines Way",
       "card_open_house_text": [
         "Open House: Sun. 11:00am-1:00pm"
@@ -71,6 +113,18 @@
       "list_price": 1450000,
       "listing_id": "841685574",
       "listing_office": "Green & Co Development",
+      "windows": []
+    },
+    {
+      "address": "724 Main Street, #107F",
+      "card_open_house_text": [
+        "Open House: Sat. 11:00am-1:00pm"
+      ],
+      "city": "Ogunquit",
+      "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/724-main-street-107f-ogunquit-me-03907/796401744",
+      "list_price": 1400000,
+      "listing_id": "796401744",
+      "listing_office": "North End Advisors",
       "windows": []
     },
     {
@@ -122,6 +176,18 @@
       "windows": []
     },
     {
+      "address": "724 Main Street, #109E",
+      "card_open_house_text": [
+        "Open House: Sat. 11:00am-1:00pm"
+      ],
+      "city": "Ogunquit",
+      "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/724-main-street-109e-ogunquit-me-03907/795896554",
+      "list_price": 1300000,
+      "listing_id": "795896554",
+      "listing_office": "North End Advisors",
+      "windows": []
+    },
+    {
       "address": "2 Harbor Woods, #2",
       "card_open_house_text": [
         "Open House: Sun. 11:00am-1:00pm"
@@ -132,14 +198,26 @@
       "listing_id": "749280760",
       "listing_office": "Green & Co Development",
       "windows": []
+    },
+    {
+      "address": "724 Main Street, #118C",
+      "card_open_house_text": [
+        "Open House: Sat. 11:00am-1:00pm"
+      ],
+      "city": "Ogunquit",
+      "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/724-main-street-118c-ogunquit-me-03907/795845252",
+      "list_price": 1100000,
+      "listing_id": "795845252",
+      "listing_office": "North End Advisors",
+      "windows": []
     }
   ],
-  "run_id": "47085703671-1",
+  "run_id": "47314629103-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
     "Biddeford": {
-      "count": 0,
+      "count": 1,
       "status": "complete"
     },
     "Kennebunk": {
@@ -155,7 +233,7 @@
       "status": "complete"
     },
     "Ogunquit": {
-      "count": 0,
+      "count": 3,
       "status": "complete"
     },
     "Old Orchard Beach": {
@@ -175,7 +253,7 @@
       "status": "complete"
     },
     "York": {
-      "count": 5,
+      "count": 7,
       "status": "complete"
     }
   }
