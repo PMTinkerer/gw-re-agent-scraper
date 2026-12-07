@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:41:01.337322+00:00",
+  "generated_at": "2026-12-07T10:44:04.710585+00:00",
   "min_list_price": 1000000,
   "open_houses": [
     {
@@ -12,66 +12,13 @@
       "list_price": 3350000,
       "listing_id": "812299085",
       "listing_office": "Anne Erwin Sotheby's International Realty",
-      "windows": []
-    },
-    {
-      "address": "63 North Street",
-      "card_open_house_text": [
-        "Open House: Sat. 11:00am-1:00pm"
-      ],
-      "city": "Kennebunkport",
-      "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/63-north-street-kennebunkport-me-04046/844255167",
-      "list_price": 3100000,
-      "listing_id": "844255167",
-      "listing_office": "Pack Maynard and Associates",
       "windows": [
         {
-          "end": "2026-12-05T18:00:00+00:00",
-          "start": "2026-12-05T16:00:00+00:00",
-          "type": "Public"
-        },
-        {
-          "end": "2026-12-06T20:00:00+00:00",
-          "start": "2026-12-06T18:00:00+00:00",
+          "end": "2026-12-12T17:00:00+00:00",
+          "start": "2026-12-12T15:00:00+00:00",
           "type": "Public"
         }
       ]
-    },
-    {
-      "address": "7 Christensen Lane",
-      "card_open_house_text": [
-        "Open House: Sat. 1:00pm-2:30pm"
-      ],
-      "city": "Kennebunk",
-      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/7-christensen-lane-kennebunk-me-04043/828750370",
-      "list_price": 2979000,
-      "listing_id": "828750370",
-      "listing_office": "Pack Maynard and Associates",
-      "windows": []
-    },
-    {
-      "address": "10 Morning Walk Lane",
-      "card_open_house_text": [
-        "Open House: Sat. 11:00am-1:00pm"
-      ],
-      "city": "Kennebunk",
-      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/10-morning-walk-lane-kennebunk-me-04043/790806437",
-      "list_price": 2499000,
-      "listing_id": "790806437",
-      "listing_office": "Portside Real Estate Group",
-      "windows": []
-    },
-    {
-      "address": "361 Long Beach Avenue",
-      "card_open_house_text": [
-        "Open House: Sun. 10:00am-12:00pm"
-      ],
-      "city": "York",
-      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/361-long-beach-avenue-york-me-03909/826140203",
-      "list_price": 2495000,
-      "listing_id": "826140203",
-      "listing_office": "Anchor Real Estate",
-      "windows": []
     },
     {
       "address": "2 Main Street, #18-501",
@@ -92,30 +39,6 @@
       ]
     },
     {
-      "address": "16 Tall Pines Way",
-      "card_open_house_text": [
-        "Open House: Sun. 11:00am-1:00pm"
-      ],
-      "city": "York",
-      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/16-tall-pines-way-york-me-03909/844688677",
-      "list_price": 1495000,
-      "listing_id": "844688677",
-      "listing_office": "The Aland Realty Group",
-      "windows": []
-    },
-    {
-      "address": "7 Harbor Woods, #7",
-      "card_open_house_text": [
-        "Open House: Sun. 11:00am-1:00pm"
-      ],
-      "city": "York",
-      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/7-harbor-woods-7-york-me-03909/841685574",
-      "list_price": 1450000,
-      "listing_id": "841685574",
-      "listing_office": "Green & Co Development",
-      "windows": []
-    },
-    {
       "address": "724 Main Street, #107F",
       "card_open_house_text": [
         "Open House: Sat. 11:00am-1:00pm"
@@ -125,54 +48,6 @@
       "list_price": 1400000,
       "listing_id": "796401744",
       "listing_office": "North End Advisors",
-      "windows": []
-    },
-    {
-      "address": "61 Fletcher Street",
-      "card_open_house_text": [
-        "Open House: Sat. 12:00pm-2:00pm"
-      ],
-      "city": "Kennebunk",
-      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/61-fletcher-street-kennebunk-me-04043/770559700",
-      "list_price": 1350000,
-      "listing_id": "770559700",
-      "listing_office": "Signature Homes Real Estate Group, LLC",
-      "windows": []
-    },
-    {
-      "address": "61 Fletcher Street",
-      "card_open_house_text": [
-        "Open House: Sat. 12:00pm-2:00pm"
-      ],
-      "city": "Kennebunk",
-      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/61-fletcher-street-kennebunk-me-04043/773155835",
-      "list_price": 1350000,
-      "listing_id": "773155835",
-      "listing_office": "Signature Homes Real Estate Group, LLC",
-      "windows": []
-    },
-    {
-      "address": "6 Harbor Woods, #6",
-      "card_open_house_text": [
-        "Open House: Sun. 11:00am-1:00pm"
-      ],
-      "city": "York",
-      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/6-harbor-woods-6-york-me-03909/840844644",
-      "list_price": 1325000,
-      "listing_id": "840844644",
-      "listing_office": "Green & Co Development",
-      "windows": []
-    },
-    {
-      "address": "Lot 1 Harbor Woods, #1",
-      "card_open_house_text": [
-        "Open House: Sun. 11:00am-1:00pm"
-      ],
-      "city": "York",
-      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/lot-1-harbor-woods-1-york-me-03909/842480088",
-      "list_price": 1305000,
-      "listing_id": "842480088",
-      "listing_office": "Green & Co Development",
       "windows": []
     },
     {
@@ -188,18 +63,6 @@
       "windows": []
     },
     {
-      "address": "2 Harbor Woods, #2",
-      "card_open_house_text": [
-        "Open House: Sun. 11:00am-1:00pm"
-      ],
-      "city": "York",
-      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/2-harbor-woods-2-york-me-03909/749280760",
-      "list_price": 1200000,
-      "listing_id": "749280760",
-      "listing_office": "Green & Co Development",
-      "windows": []
-    },
-    {
       "address": "724 Main Street, #118C",
       "card_open_house_text": [
         "Open House: Sat. 11:00am-1:00pm"
@@ -212,7 +75,7 @@
       "windows": []
     }
   ],
-  "run_id": "47314629103-1",
+  "run_id": "47798802661-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
@@ -221,11 +84,11 @@
       "status": "complete"
     },
     "Kennebunk": {
-      "count": 4,
+      "count": 0,
       "status": "complete"
     },
     "Kennebunkport": {
-      "count": 1,
+      "count": 0,
       "status": "complete"
     },
     "Kittery": {
@@ -253,7 +116,7 @@
       "status": "complete"
     },
     "York": {
-      "count": 7,
+      "count": 1,
       "status": "complete"
     }
   }
