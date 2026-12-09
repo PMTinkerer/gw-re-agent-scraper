@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:17:37.388553+00:00",
+  "generated_at": "2026-12-09T11:09:42.954867+00:00",
   "min_list_price": 1000000,
   "open_houses": [
     {
@@ -21,6 +21,29 @@
       ]
     },
     {
+      "address": "10 Morning Walk Lane",
+      "card_open_house_text": [
+        "Open House: Sat. 11:00am-1:00pm"
+      ],
+      "city": "Kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/10-morning-walk-lane-kennebunk-me-04043/790806437",
+      "list_price": 2499000,
+      "listing_id": "790806437",
+      "listing_office": "Portside Real Estate Group, LLC",
+      "windows": [
+        {
+          "end": "2026-12-12T18:00:00+00:00",
+          "start": "2026-12-12T16:00:00+00:00",
+          "type": "Public"
+        },
+        {
+          "end": "2026-12-13T18:00:00+00:00",
+          "start": "2026-12-13T16:00:00+00:00",
+          "type": "Public"
+        }
+      ]
+    },
+    {
       "address": "2 Main Street, #18-501",
       "card_open_house_text": [
         "Open House: Sun. 10:30am-12:00pm"
@@ -29,7 +52,7 @@
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-18-501-biddeford-me-04005/813227351",
       "list_price": 1499000,
       "listing_id": "813227351",
-      "listing_office": "Portside Real Estate Group",
+      "listing_office": "Portside Real Estate Group, LLC",
       "windows": [
         {
           "end": "2026-12-13T17:00:00+00:00",
@@ -37,6 +60,30 @@
           "type": "Public"
         }
       ]
+    },
+    {
+      "address": "134 Stewart Drive",
+      "card_open_house_text": [
+        "Open House: Sat. 1:00pm-3:00pm"
+      ],
+      "city": "Scarborough",
+      "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/134-stewart-drive-scarborough-me-04074/739455345",
+      "list_price": 1450000,
+      "listing_id": "739455345",
+      "listing_office": "Bedard Homes and Realty",
+      "windows": []
+    },
+    {
+      "address": "20 Freedom Road",
+      "card_open_house_text": [
+        "Open House: Sun. 11:00am-1:00pm"
+      ],
+      "city": "Scarborough",
+      "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/20-freedom-road-scarborough-me-04074/813154364",
+      "list_price": 1449000,
+      "listing_id": "813154364",
+      "listing_office": "Keller Williams Realty",
+      "windows": []
     },
     {
       "address": "724 Main Street, #107F",
@@ -75,7 +122,7 @@
       "windows": []
     }
   ],
-  "run_id": "48038316011-1",
+  "run_id": "48280397686-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
@@ -84,7 +131,7 @@
       "status": "complete"
     },
     "Kennebunk": {
-      "count": 0,
+      "count": 1,
       "status": "complete"
     },
     "Kennebunkport": {
@@ -108,7 +155,7 @@
       "status": "complete"
     },
     "Scarborough": {
-      "count": 0,
+      "count": 2,
       "status": "complete"
     },
     "Wells": {
