@@ -10,7 +10,10 @@ import re
 
 from .maine_parser import _parse_city_state_zip
 
-_BREAK = r"\\\\\s*\\\\\s*"
+# The source's line break inside a card. Firecrawl wrote it as two backslashes
+# and a newline until 2026-12-10 (run 48524200933), then as one backslash and a
+# newline; the page itself did not change. Both spellings are accepted.
+_BREAK = r"\\{1,2}\s*\\{1,2}\s*"
 # Detailed cards have a price/status line followed by the source's double break.
 # Compact map cards and repeated photo links do not have this structure.
 _CARD_START = re.compile(r"\$[^\n\\]*" + _BREAK)

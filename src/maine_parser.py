@@ -18,11 +18,11 @@ def _make_card_re(status_pattern: str) -> re.Pattern:
         5=beds   6=baths   7=sqft     8=listing_office  9=detail_url
     """
     return re.compile(
-        r'\$\s*([\d,]+)\s*(' + status_pattern + r')\\\\\s*\\\\\s*'
-        r'\*\*([^*]+)\*\*\s+\*\*([^*]+)\*\*\\\\\s*\\\\\s*'
-        r'(\d+)\s+Beds?\\\\\s*\\\\\s*'
-        r'(\d+)\s+Baths?\\\\\s*\\\\\s*'
-        r'([\d,]+)\s+sqft\\\\\s*\\\\\s*'
+        r'\$\s*([\d,]+)\s*(' + status_pattern + r')\\{1,2}\s*\\{1,2}\s*'
+        r'\*\*([^*]+)\*\*\s+\*\*([^*]+)\*\*\\{1,2}\s*\\{1,2}\s*'
+        r'(\d+)\s+Beds?\\{1,2}\s*\\{1,2}\s*'
+        r'(\d+)\s+Baths?\\{1,2}\s*\\{1,2}\s*'
+        r'([\d,]+)\s+sqft\\{1,2}\s*\\{1,2}\s*'
         r'Brought to you by\s+([^\]]+?)\]'
         r'\((https://mainelistings\.com/listings/[^)]+)\)',
         re.DOTALL,
