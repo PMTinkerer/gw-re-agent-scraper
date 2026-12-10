@@ -15,4 +15,4 @@ jobs:
         run: |
           gh run download 48524200933 -R "$GITHUB_REPOSITORY" -n active-refresh-diagnostics-48524200933-1 -D diag
           find diag -type f -print
-          for f in diag/*.json; do echo "=== $f"; python3 -c 'import json,sys;d=json.load(open(sys.argv[1]));print(json.dumps(d,indent=1)[:60000])' "$f"; done
+          for f in diag/*.json; do echo "=== $f"; python3 -c 'import json,sys;d=json.load(open(sys.argv[1]));print({k:v for k,v in d.items() if k!="markdown"});print("MDSTART");print(d.get("markdown",""));print("MDEND")' "$f"; done
