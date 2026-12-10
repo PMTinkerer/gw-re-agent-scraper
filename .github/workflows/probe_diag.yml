@@ -1,0 +1,18 @@
+name: Temporary diagnostics probe
+on:
+  push:
+    branches: [claude/probe-active-cards-1210]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print retained diagnostics from run 48524200933
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 48524200933 -R "$GITHUB_REPOSITORY" -n active-refresh-diagnostics-48524200933-1 -D diag
+          find diag -type f -print
+          for f in diag/*.json; do echo "=== $f"; python3 -c 'import json,sys;d=json.load(open(sys.argv[1]));print(json.dumps(d,indent=1)[:60000])' "$f"; done
