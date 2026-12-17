@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-16T10:38:51.654514+00:00",
+  "generated_at": "2026-12-17T11:03:04.479696+00:00",
   "min_list_price": 1000000,
   "open_houses": [
+    {
+      "address": "15 Isle Ave Avenue, #102",
+      "card_open_house_text": [
+        "Open House: Sun. 11:00am-1:00pm"
+      ],
+      "city": "Saco",
+      "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/15-isle-ave-avenue-102-saco-me-04072/840806786",
+      "list_price": 1599000,
+      "listing_id": "840806786",
+      "listing_office": "Forge Real Estate",
+      "windows": [
+        {
+          "end": "2026-12-20T18:00:00+00:00",
+          "start": "2026-12-20T16:00:00+00:00",
+          "type": "Public"
+        }
+      ]
+    },
     {
       "address": "7 Harbor Woods, #7",
       "card_open_house_text": [
@@ -67,9 +85,27 @@
       "listing_id": "749280760",
       "listing_office": "Green & Co Development",
       "windows": []
+    },
+    {
+      "address": "19 Bridge Street, #2",
+      "card_open_house_text": [
+        "Open House: Sat. 10:30am-12:30pm"
+      ],
+      "city": "Kittery",
+      "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/19-bridge-street-2-kittery-me-03904/855254174",
+      "list_price": 1150000,
+      "listing_id": "855254174",
+      "listing_office": "Portside Real Estate Group, LLC",
+      "windows": [
+        {
+          "end": "2026-12-19T17:30:00+00:00",
+          "start": "2026-12-19T15:30:00+00:00",
+          "type": "Public"
+        }
+      ]
     }
   ],
-  "run_id": "49773110047-1",
+  "run_id": "50029589014-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
@@ -86,7 +122,7 @@
       "status": "complete"
     },
     "Kittery": {
-      "count": 0,
+      "count": 1,
       "status": "complete"
     },
     "Ogunquit": {
@@ -98,7 +134,7 @@
       "status": "complete"
     },
     "Saco": {
-      "count": 0,
+      "count": 1,
       "status": "complete"
     },
     "Scarborough": {
