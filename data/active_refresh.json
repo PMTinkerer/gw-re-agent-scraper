@@ -28,7 +28,6 @@
     "1642110",
     "1642130",
     "1643909",
-    "1643996",
     "1644089",
     "1644151",
     "1644152",
@@ -55,6 +54,7 @@
     "1654909",
     "1654913",
     "1655350",
+    "1655762",
     "1656189",
     "1656228",
     "1656281",
@@ -121,7 +121,6 @@
     "1666761",
     "1667015",
     "1667151",
-    "1667451",
     "1667633",
     "1667654",
     "1667672",
@@ -206,11 +205,9 @@
     "1674391",
     "1674472",
     "1674502",
-    "1674573",
     "1674594",
     "1674667",
     "1674679",
-    "1674697",
     "1674755",
     "1674777",
     "1674911",
@@ -243,6 +240,7 @@
     "1676236",
     "1676280",
     "1676288",
+    "1676317",
     "1676412",
     "1676435",
     "1676473",
@@ -418,7 +416,6 @@
     "1682890",
     "1682895",
     "1682934",
-    "1682935",
     "1682969",
     "1682993",
     "1682996",
@@ -617,7 +614,6 @@
     "1687218",
     "1687219",
     "1687248",
-    "1687295",
     "1687307",
     "1687353",
     "1687356",
@@ -707,7 +703,6 @@
     "1689122",
     "1689131",
     "1689142",
-    "1689167",
     "1689183",
     "1689188",
     "1689194",
@@ -729,7 +724,6 @@
     "1689330",
     "1689341",
     "1689344",
-    "1689360",
     "1689374",
     "1689426",
     "1689427",
@@ -749,7 +743,6 @@
     "1689738",
     "1689742",
     "1689747",
-    "1689804",
     "1689828",
     "1689847",
     "1689879",
@@ -762,11 +755,13 @@
     "1690073",
     "1690082",
     "1690123",
-    "1690138"
+    "1690138",
+    "1690186",
+    "1690188"
   ],
   "complete": true,
-  "completed_at": "2026-12-16T10:38:45.781082+00:00",
-  "database_sha256": "cf915371d2cce91668371c42c9110bc5721369e4e37a3f4032f77aa9498eafeb",
+  "completed_at": "2026-12-17T11:02:57.736138+00:00",
+  "database_sha256": "fed8f098efdb6b29b5065a83ad5075ec3a65ab19a58ee04f0479b9ef7299b51e",
   "discovery_requests": {
     "biddeford": 9,
     "kennebunk": 9,
@@ -774,7 +769,7 @@
     "kittery": 6,
     "ogunquit": 4,
     "old orchard beach": 10,
-    "saco": 6,
+    "saco": 8,
     "scarborough": 6,
     "wells": 16,
     "york": 9
@@ -127621,6 +127616,14 @@
       "status": "Closed"
     },
     {
+      "city": "biddeford",
+      "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/6-proctor-road-a-biddeford-me-04005/655590147",
+      "mls_number": "1643996",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/3-cornish-avenue-york-me-03909/655593526",
       "mls_number": "1643997",
@@ -128864,7 +128867,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/4-ice-house-point-york-me-03909/689039221",
       "mls_number": "1649459",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -130472,7 +130475,7 @@
       "city": "ogunquit",
       "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/22-adams-lane-ogunquit-me-03907/733537778",
       "mls_number": "1653129",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -130632,7 +130635,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/1-hall-street-kennebunk-me-04043/734488065",
       "mls_number": "1653420",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -130736,7 +130739,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/11-creekside-court-6-kennebunk-me-04043/735667492",
       "mls_number": "1653726",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -131824,7 +131827,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/580-hiltons-lane-4-wells-me-04090/742653515",
       "mls_number": "1655444",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132144,7 +132147,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/1-brickyard-lane-dd-york-me-03909/744435595",
       "mls_number": "1655928",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132512,7 +132515,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/9-e-grand-avenue-12-scarborough-me-04074/746318465",
       "mls_number": "1656666",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -132928,7 +132931,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/371-webhannet-drive-1-wells-me-04090/747549185",
       "mls_number": "1657258",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133008,7 +133011,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/430-post-road-185-wells-me-04090/747866705",
       "mls_number": "1657431",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133048,7 +133051,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/430-post-road-217-wells-me-04090/748130491",
       "mls_number": "1657509",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133328,7 +133331,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/13-creekside-court-7-kennebunk-me-04043/748931493",
       "mls_number": "1657881",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133496,7 +133499,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/525-post-road-wells-me-04090/749219937",
       "mls_number": "1658047",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133504,7 +133507,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/525-post-road-wells-me-04090/749229983",
       "mls_number": "1658055",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133576,7 +133579,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/1-cherry-lane-1-york-me-03909/749276923",
       "mls_number": "1658098",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133792,7 +133795,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/50-mason-street-biddeford-me-04005/751268660",
       "mls_number": "1658490",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133840,7 +133843,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/5-village-park-drive-22-york-me-03909/751444304",
       "mls_number": "1658562",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -133992,7 +133995,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/1-robinson-way-a143-kennebunk-me-04043/751868933",
       "mls_number": "1658853",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -134584,7 +134587,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/56-plaisted-road-york-me-03909/753796090",
       "mls_number": "1659864",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -134736,7 +134739,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/238-laudholm-farm-road-wells-me-04090/754071433",
       "mls_number": "1660038",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -134968,7 +134971,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/0-n-berwick-road-wells-me-04090/754810941",
       "mls_number": "1660506",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -135232,7 +135235,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/430-post-road-277-wells-me-04090/755735777",
       "mls_number": "1661142",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -135440,7 +135443,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/1139-post-road-27-wells-me-04090/757225414",
       "mls_number": "1661435",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -135520,7 +135523,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/33-paul-street-york-me-03909/757446607",
       "mls_number": "1661553",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -135536,7 +135539,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/391-west-street-2-biddeford-me-04005/757471654",
       "mls_number": "1661592",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -135624,7 +135627,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/430-post-road-126-wells-me-04090/757704023",
       "mls_number": "1661727",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -135784,7 +135787,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03911/10376/439-york-street-york-me-03911/758070448",
       "mls_number": "1661919",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136168,7 +136171,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/6-atlantic-drive-6-scarborough-me-04074/758731994",
       "mls_number": "1662359",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136208,7 +136211,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/439-york-street-york-me-03909/758834916",
       "mls_number": "1662449",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136216,7 +136219,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/149-summer-street-biddeford-me-04005/758871511",
       "mls_number": "1662476",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136288,7 +136291,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/6-dingle-road-4-york-me-03909/759611768",
       "mls_number": "1662683",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136296,7 +136299,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/6-dingle-road-5-york-me-03909/759612526",
       "mls_number": "1662686",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136528,7 +136531,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/430-post-road-98-wells-me-04090/760113919",
       "mls_number": "1662986",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136536,7 +136539,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/430-post-road-273-wells-me-04090/760114095",
       "mls_number": "1662987",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136672,7 +136675,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/14-juniper-street-old-orchard-beach-me-04064/760418432",
       "mls_number": "1663272",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -136904,7 +136907,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/118-north-street-kennebunkport-me-04046/760911731",
       "mls_number": "1663634",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137040,7 +137043,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/34-york-street-york-me-03909/761823199",
       "mls_number": "1663906",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137216,7 +137219,7 @@
       "city": "ogunquit",
       "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/200-shore-road-ogunquit-me-03907/762448123",
       "mls_number": "1664257",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137240,7 +137243,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/1-boundary-way-kennebunk-me-04043/762562216",
       "mls_number": "1664330",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137472,7 +137475,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/1-robinson-way-a198-kennebunk-me-04043/763316092",
       "mls_number": "1664716",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137592,7 +137595,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/17-randall-avenue-old-orchard-beach-me-04064/763781567",
       "mls_number": "1664913",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137624,7 +137627,7 @@
       "city": "ogunquit",
       "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/200-shore-road-ogunquit-me-03907/763953738",
       "mls_number": "1664969",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137760,7 +137763,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/57-saco-avenue-old-orchard-beach-me-04064/765301688",
       "mls_number": "1665158",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137816,7 +137819,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/34-york-street-york-me-03909/765355411",
       "mls_number": "1665207",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137928,7 +137931,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/33-bay-haven-road-lot-b-york-me-03909/765677537",
       "mls_number": "1665459",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -137936,7 +137939,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/57-saco-avenue-old-orchard-beach-me-04064/765685953",
       "mls_number": "1665476",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -138320,7 +138323,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03902/10376/115-agamenticus-avenue-york-me-03902/769642636",
       "mls_number": "1666260",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -138488,7 +138491,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/12-creekside-court-11-kennebunk-me-04043/769876930",
       "mls_number": "1666440",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -139053,6 +139056,14 @@
       "status": "Unverified"
     },
     {
+      "city": "scarborough",
+      "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/1-cross-street-220-scarborough-me-04074/771409200",
+      "mls_number": "1667451",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/9-robert-lane-wells-me-04090/771426782",
       "mls_number": "1667467",
@@ -139192,7 +139203,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/34-york-street-york-me-03909/771799082",
       "mls_number": "1667717",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -139552,7 +139563,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/37-westhaven-lane-wells-me-04090/773023708",
       "mls_number": "1668454",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -139736,7 +139747,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/40-summer-street-kennebunk-me-04043/773646126",
       "mls_number": "1668802",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140040,7 +140051,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/12-14-bayview-avenue-biddeford-me-04005/775053308",
       "mls_number": "1669581",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140104,7 +140115,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/159-stewart-drive-0-scarborough-me-04074/775332847",
       "mls_number": "1669735",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140112,7 +140123,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-18-501-biddeford-me-04005/775349473",
       "mls_number": "1669753",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140144,7 +140155,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/353-pool-street-biddeford-me-04005/775386858",
       "mls_number": "1669797",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140152,7 +140163,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-15-310-biddeford-me-04005/775386866",
       "mls_number": "1669799",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140256,7 +140267,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-17-410-biddeford-me-04005/775725695",
       "mls_number": "1669989",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140392,7 +140403,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/5-winterbrook-court-york-me-03909/776167257",
       "mls_number": "1670288",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -140552,7 +140563,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/12-wilson-avenue-wells-me-04090/776941634",
       "mls_number": "1670720",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141376,7 +141387,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03911/10376/565-york-street-york-me-03911/781326778",
       "mls_number": "1672619",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141536,7 +141547,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/1-willow-ridge-ridge-biddeford-me-04005/782016957",
       "mls_number": "1672938",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141680,7 +141691,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/91-western-avenue-3-biddeford-me-04005/782569098",
       "mls_number": "1673217",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141720,7 +141731,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/93-crossing-road-wells-me-04090/782863294",
       "mls_number": "1673311",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -141880,7 +141891,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/7-jordan-drive-biddeford-me-04005/783582627",
       "mls_number": "1673576",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142144,7 +142155,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/23-college-drive-723-wells-me-04090/784559645",
       "mls_number": "1673953",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142264,7 +142275,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/71-old-pool-road-biddeford-me-04005/785226551",
       "mls_number": "1674218",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142272,7 +142283,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/78-ember-lane-wells-me-04090/785239290",
       "mls_number": "1674223",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142280,7 +142291,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/88-windward-pointe-drive-88-wells-me-04090/785262893",
       "mls_number": "1674233",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142328,7 +142339,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/9-gull-lane-wells-me-04090/785375588",
       "mls_number": "1674332",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142392,7 +142403,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-15-418-biddeford-me-04005/785853865",
       "mls_number": "1674442",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142400,7 +142411,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-15-518-biddeford-me-04005/785855564",
       "mls_number": "1674443",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142448,7 +142459,15 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/91-college-drive-6-wells-me-04090/786413600",
       "mls_number": "1674535",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
+      "city": "ogunquit",
+      "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/30-shore-road-ogunquit-me-03907/786471034",
+      "mls_number": "1674573",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142483,6 +142502,14 @@
       "observed_at": "2026-08-12T11:47:22.245276+00:00",
       "reason": "previously_recorded_inactive_status",
       "status": "Closed"
+    },
+    {
+      "city": "ogunquit",
+      "detail_url": "https://mainelistings.com/listings/ME/Ogunquit/03907/10376/30-shore-road-ogunquit-me-03907/786810064",
+      "mls_number": "1674697",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "ogunquit",
@@ -142552,7 +142579,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-35-107-biddeford-me-04005/786958505",
       "mls_number": "1674782",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142600,7 +142627,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/25-clifford-street-biddeford-me-04005/787218098",
       "mls_number": "1674878",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142696,7 +142723,7 @@
       "city": "kennebunk",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/10-creekside-court-10-kennebunk-me-04043/787575296",
       "mls_number": "1675039",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -142792,7 +142819,7 @@
       "city": "kennebunkport",
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/36-skipper-joe-s-point-road-kennebunkport-me-04046/788011576",
       "mls_number": "1675262",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143261,14 +143288,6 @@
       "status": "Closed"
     },
     {
-      "city": "wells",
-      "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/874-sanford-road-wells-me-04090/790438937",
-      "mls_number": "1676317",
-      "observed_at": "2026-12-11T10:21:15.375319+00:00",
-      "reason": "absent_from_complete_active_search_status_confirmed",
-      "status": "Pending"
-    },
-    {
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/41-hall-avenue-saco-me-04072/790438936",
       "mls_number": "1676319",
@@ -143400,7 +143419,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04106/10376/202-emerald-drive-scarborough-me-04106/791506343",
       "mls_number": "1676598",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143472,7 +143491,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/17-leighton-farm-road-scarborough-me-04074/792096140",
       "mls_number": "1676783",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143480,7 +143499,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/157-stewart-drive-0-scarborough-me-04074/792101500",
       "mls_number": "1676789",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143544,7 +143563,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/2-main-street-35-206-biddeford-me-04005/792251458",
       "mls_number": "1676944",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143824,7 +143843,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/21-cathedral-oaks-drive-biddeford-me-04005/795218353",
       "mls_number": "1677809",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -143984,7 +144003,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/85-running-hill-road-scarborough-me-04074/795913932",
       "mls_number": "1678044",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144048,7 +144067,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/412-post-road-s1-wells-me-04090/796369565",
       "mls_number": "1678140",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144176,7 +144195,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/15-rocky-hill-road-york-me-03909/797482271",
       "mls_number": "1678455",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144232,7 +144251,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/6-buckleys-court-biddeford-me-04005/797635542",
       "mls_number": "1678571",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144312,7 +144331,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/419-425-york-street-york-me-03909/798155127",
       "mls_number": "1678725",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144496,7 +144515,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/414-hill-street-biddeford-me-04005/799505787",
       "mls_number": "1679281",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144800,7 +144819,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/1-sokokis-road-biddeford-me-04005/801836823",
       "mls_number": "1679977",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144824,7 +144843,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/33-emerson-way-scarborough-me-04074/801908883",
       "mls_number": "1680032",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144840,7 +144859,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/863-littlefield-road-wells-me-04090/801939119",
       "mls_number": "1680051",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -144920,7 +144939,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/20-spring-pond-circle-york-me-03909/802165066",
       "mls_number": "1680136",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145208,7 +145227,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/1-colton-lane-101-biddeford-me-04005/804857943",
       "mls_number": "1680779",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145216,7 +145235,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/36-skyline-circle-wells-me-04090/804976099",
       "mls_number": "1680851",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145264,7 +145283,7 @@
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/11-sentry-hill-road-york-me-03909/805183688",
       "mls_number": "1680930",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145376,7 +145395,7 @@
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/223-chick-crossing-road-wells-me-04090/805925280",
       "mls_number": "1681159",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145392,7 +145411,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/6-vista-drive-scarborough-me-04074/806000508",
       "mls_number": "1681191",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145592,7 +145611,7 @@
       "city": "old orchard beach",
       "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/6-pine-avenue-old-orchard-beach-me-04064/808057837",
       "mls_number": "1681665",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145632,7 +145651,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/220-alfred-street-biddeford-me-04005/808437468",
       "mls_number": "1681799",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145776,7 +145795,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/279-hill-street-biddeford-me-04005/809183867",
       "mls_number": "1682039",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145816,7 +145835,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/144-alfred-street-biddeford-me-04005/809747642",
       "mls_number": "1682192",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -145944,7 +145963,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/42-river-woods-drive-scarborough-me-04074/811396676",
       "mls_number": "1682555",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146064,7 +146083,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/5-marsh-bend-drive-scarborough-me-04074/812398043",
       "mls_number": "1682751",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146152,7 +146171,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/181-graham-street-biddeford-me-04005/813102775",
       "mls_number": "1682871",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146211,6 +146230,14 @@
       "observed_at": "2026-10-16T10:25:55.697895+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Pending"
+    },
+    {
+      "city": "saco",
+      "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/15-thunder-road-saco-me-04072/813363571",
+      "mls_number": "1682935",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "york",
@@ -146440,7 +146467,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/7-river-woods-drive-scarborough-me-04074/818303550",
       "mls_number": "1683609",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146680,7 +146707,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/6-landlocked-lane-6-scarborough-me-04074/821753025",
       "mls_number": "1684138",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146688,7 +146715,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/6-landlocked-lane-6-scarborough-me-04074/821756198",
       "mls_number": "1684141",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -146696,7 +146723,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/4-ardora-circle-scarborough-me-04074/822218755",
       "mls_number": "1684207",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -147288,7 +147315,7 @@
       "city": "saco",
       "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/1-spool-street-101-saco-me-04072/831760425",
       "mls_number": "1686215",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -147360,7 +147387,7 @@
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/5-marsh-bend-drive-scarborough-me-04074/833708503",
       "mls_number": "1686673",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -147481,6 +147508,14 @@
       "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/9-adams-road-kittery-me-03904/837943116",
       "mls_number": "1687294",
       "observed_at": "2026-11-23T10:18:44.213824+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
+      "city": "biddeford",
+      "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/154-pool-street-biddeford-me-04005/837946902",
+      "mls_number": "1687295",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Pending"
     },
@@ -147632,7 +147667,7 @@
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/50-cathedral-oaks-drive-biddeford-me-04005/843442221",
       "mls_number": "1688376",
-      "observed_at": "2026-12-09T10:22:43.116772+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_unresolved",
       "status": "Unverified"
     },
@@ -147725,6 +147760,14 @@
       "status": "Pending"
     },
     {
+      "city": "kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/42-sedgewood-drive-kennebunk-me-04043/848450790",
+      "mls_number": "1689167",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/63-elmwood-avenue-scarborough-me-04074/849226749",
       "mls_number": "1689279",
@@ -147737,6 +147780,14 @@
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/24-stratton-road-24-scarborough-me-04074/849829741",
       "mls_number": "1689331",
       "observed_at": "2026-12-11T10:21:15.375319+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
+      "city": "york",
+      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/211-southside-road-york-me-03909/849942767",
+      "mls_number": "1689360",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Pending"
     },
@@ -147761,6 +147812,14 @@
       "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/5-lake-brook-drive-kennebunk-me-04043/853688133",
       "mls_number": "1689625",
       "observed_at": "2026-12-14T10:22:13.593307+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
+      "city": "york",
+      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/1-hawthorne-lane-york-me-03909/854316011",
+      "mls_number": "1689804",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Pending"
     },
@@ -148334,8 +148393,12 @@
       ],
       "saco": [
         {
-          "maximum": 499900,
+          "maximum": 369900,
           "minimum": null
+        },
+        {
+          "maximum": 499900,
+          "minimum": 369901
         },
         {
           "maximum": 599900,
@@ -148458,9 +148521,9 @@
       ]
     }
   },
-  "run_id": "49773110047-1",
+  "run_id": "50029589014-1",
   "schema_version": 1,
-  "started_at": "2026-12-16T10:17:33.051418+00:00",
+  "started_at": "2026-12-17T10:17:31.985652+00:00",
   "towns": [
     "biddeford",
     "kennebunk",
@@ -148477,19 +148540,25 @@
     {
       "detail_url": "https://mainelistings.com/listings/759917817",
       "discovery_town": "old orchard beach",
-      "observed_at": "2026-12-16T10:17:33.051418+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "reason": "new_listing_details_unresolved_or_retry_exhausted"
+    },
+    {
+      "detail_url": "https://mainelistings.com/listings/790443908",
+      "discovery_town": "wells",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     },
     {
       "detail_url": "https://mainelistings.com/listings/792603254",
       "discovery_town": "wells",
-      "observed_at": "2026-12-16T10:17:33.051418+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     },
     {
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/83-ocean-ave-extension-york-me-03909/833954833",
       "discovery_town": "york",
-      "observed_at": "2026-12-16T10:17:33.051418+00:00",
+      "observed_at": "2026-12-17T10:17:31.985652+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     }
   ]
