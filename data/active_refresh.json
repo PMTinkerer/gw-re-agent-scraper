@@ -43,7 +43,6 @@
     "1651107",
     "1651124",
     "1651545",
-    "1651752",
     "1652693",
     "1652726",
     "1653175",
@@ -66,7 +65,6 @@
     "1657257",
     "1657407",
     "1657725",
-    "1657727",
     "1657775",
     "1658022",
     "1658101",
@@ -123,13 +121,10 @@
     "1667151",
     "1667633",
     "1667654",
-    "1667672",
     "1667718",
     "1667809",
     "1667864",
-    "1667980",
     "1668048",
-    "1668110",
     "1668355",
     "1668401",
     "1668410",
@@ -362,7 +357,6 @@
     "1681037",
     "1681070",
     "1681142",
-    "1681158",
     "1681208",
     "1681289",
     "1681320",
@@ -396,6 +390,7 @@
     "1682397",
     "1682401",
     "1682438",
+    "1682457",
     "1682558",
     "1682585",
     "1682599",
@@ -426,7 +421,6 @@
     "1683124",
     "1683152",
     "1683155",
-    "1683164",
     "1683175",
     "1683179",
     "1683206",
@@ -615,7 +609,6 @@
     "1687219",
     "1687248",
     "1687307",
-    "1687353",
     "1687356",
     "1687361",
     "1687376",
@@ -646,7 +639,6 @@
     "1688009",
     "1688014",
     "1688042",
-    "1688087",
     "1688114",
     "1688115",
     "1688116",
@@ -729,7 +721,6 @@
     "1689427",
     "1689441",
     "1689448",
-    "1689508",
     "1689525",
     "1689528",
     "1689531",
@@ -757,11 +748,13 @@
     "1690123",
     "1690138",
     "1690186",
-    "1690188"
+    "1690188",
+    "1690283",
+    "1690287"
   ],
   "complete": true,
-  "completed_at": "2026-12-17T11:02:57.736138+00:00",
-  "database_sha256": "fed8f098efdb6b29b5065a83ad5075ec3a65ab19a58ee04f0479b9ef7299b51e",
+  "completed_at": "2026-12-18T10:36:20.920406+00:00",
+  "database_sha256": "7b23f8e37cda290785900f2efa810e96e638bf1fb034164a847bbb9694429aa4",
   "discovery_requests": {
     "biddeford": 9,
     "kennebunk": 9,
@@ -769,7 +762,7 @@
     "kittery": 6,
     "ogunquit": 4,
     "old orchard beach": 10,
-    "saco": 8,
+    "saco": 7,
     "scarborough": 6,
     "wells": 16,
     "york": 9
@@ -129848,6 +129841,14 @@
       "status": "Closed"
     },
     {
+      "city": "biddeford",
+      "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/8-days-landing-biddeford-me-04005/714855996",
+      "mls_number": "1651752",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/8-jeremiah-lane-york-me-03909/714869963",
       "mls_number": "1651753",
@@ -133254,6 +133255,14 @@
       "observed_at": "2026-04-21T15:48:34.783687+00:00",
       "reason": "previously_recorded_inactive_status",
       "status": "Closed"
+    },
+    {
+      "city": "wells",
+      "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/lot-16-rolling-woods-lane-wells-me-04090/748630859",
+      "mls_number": "1657727",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
     },
     {
       "city": "saco",
@@ -139160,6 +139169,14 @@
       "status": "Closed"
     },
     {
+      "city": "biddeford",
+      "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/6-lafayette-street-1-biddeford-me-04005/771749989",
+      "mls_number": "1667672",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
       "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/5-winding-way-scarborough-me-04074/771755423",
       "mls_number": "1667679",
@@ -139337,6 +139354,14 @@
     },
     {
       "city": "scarborough",
+      "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/23-frontrunner-way-b-1b-scarborough-me-04074/772147131",
+      "mls_number": "1667980",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
+    },
+    {
+      "city": "scarborough",
       "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/13-harlow-street-scarborough-me-04074/772161250",
       "mls_number": "1667992",
       "observed_at": "2026-06-19T14:25:56.269971+00:00",
@@ -139414,6 +139439,14 @@
       "observed_at": "2026-06-26T13:29:56.960541+00:00",
       "reason": "previously_recorded_inactive_status",
       "status": "Closed"
+    },
+    {
+      "city": "kennebunk",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunk/04043/10376/3-belfast-lane-kennebunk-me-04043/772408593",
+      "mls_number": "1668110",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "kennebunk",
@@ -145392,6 +145425,14 @@
       "status": "Pending"
     },
     {
+      "city": "york",
+      "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/35-brave-boat-harbor-road-york-me-03909/805919723",
+      "mls_number": "1681158",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
       "city": "wells",
       "detail_url": "https://mainelistings.com/listings/ME/Wells/04090/10376/223-chick-crossing-road-wells-me-04090/805925280",
       "mls_number": "1681159",
@@ -145928,14 +145969,6 @@
       "status": "Unverified"
     },
     {
-      "city": "biddeford",
-      "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/3-saint-marys-street-biddeford-me-04005/810952991",
-      "mls_number": "1682457",
-      "observed_at": "2026-12-11T10:21:15.375319+00:00",
-      "reason": "absent_from_complete_active_search_status_unresolved",
-      "status": "Unverified"
-    },
-    {
       "city": "york",
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/136-bog-road-york-me-03909/811034347",
       "mls_number": "1682478",
@@ -146318,6 +146351,14 @@
       "observed_at": "2026-10-26T10:29:33.776293+00:00",
       "reason": "observed_in_complete_active_search",
       "status": "Pending"
+    },
+    {
+      "city": "old orchard beach",
+      "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/39-garden-street-old-orchard-beach-me-04064/814791223",
+      "mls_number": "1683164",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "scarborough",
@@ -147520,6 +147561,14 @@
       "status": "Pending"
     },
     {
+      "city": "kennebunkport",
+      "detail_url": "https://mainelistings.com/listings/ME/Kennebunkport/04046/10376/5-spang-farm-road-kennebunkport-me-04046/839219953",
+      "mls_number": "1687353",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
       "city": "biddeford",
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/33-hill-street-biddeford-me-04005/840118409",
       "mls_number": "1687526",
@@ -147612,6 +147661,14 @@
       "detail_url": "https://mainelistings.com/listings/ME/Biddeford/04005/10376/22-26-south-street-biddeford-me-04005/842075289",
       "mls_number": "1688005",
       "observed_at": "2026-12-14T10:22:13.593307+00:00",
+      "reason": "absent_from_complete_active_search_status_confirmed",
+      "status": "Pending"
+    },
+    {
+      "city": "saco",
+      "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/70-wedgewood-drive-saco-me-04072/842402329",
+      "mls_number": "1688087",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Pending"
     },
@@ -147798,6 +147855,14 @@
       "observed_at": "2026-12-11T10:21:15.375319+00:00",
       "reason": "absent_from_complete_active_search_status_confirmed",
       "status": "Pending"
+    },
+    {
+      "city": "saco",
+      "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/9-pilgrim-lane-saco-me-04072/852589209",
+      "mls_number": "1689508",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
+      "reason": "absent_from_complete_active_search_status_unresolved",
+      "status": "Unverified"
     },
     {
       "city": "kittery",
@@ -148521,9 +148586,9 @@
       ]
     }
   },
-  "run_id": "50029589014-1",
+  "run_id": "50274369651-1",
   "schema_version": 1,
-  "started_at": "2026-12-17T10:17:31.985652+00:00",
+  "started_at": "2026-12-18T10:17:32.031982+00:00",
   "towns": [
     "biddeford",
     "kennebunk",
@@ -148540,25 +148605,25 @@
     {
       "detail_url": "https://mainelistings.com/listings/759917817",
       "discovery_town": "old orchard beach",
-      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     },
     {
       "detail_url": "https://mainelistings.com/listings/790443908",
       "discovery_town": "wells",
-      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     },
     {
       "detail_url": "https://mainelistings.com/listings/792603254",
       "discovery_town": "wells",
-      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     },
     {
       "detail_url": "https://mainelistings.com/listings/ME/York/03909/10376/83-ocean-ave-extension-york-me-03909/833954833",
       "discovery_town": "york",
-      "observed_at": "2026-12-17T10:17:31.985652+00:00",
+      "observed_at": "2026-12-18T10:17:32.031982+00:00",
       "reason": "new_listing_details_unresolved_or_retry_exhausted"
     }
   ]
