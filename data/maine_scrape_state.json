@@ -3,54 +3,54 @@
     "kittery": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.974762"
+      "completed_at": "2026-12-21T11:35:48.299515"
     },
     "york": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.496382"
+      "completed_at": "2026-12-21T11:35:48.238519"
     },
     "ogunquit": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.235032"
+      "completed_at": "2026-12-21T11:35:47.897616"
     },
     "wells": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.254507"
+      "completed_at": "2026-12-21T11:35:48.051009"
     },
     "kennebunk": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.260896"
+      "completed_at": "2026-12-21T11:35:48.290503"
     },
     "kennebunkport": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.118269"
+      "completed_at": "2026-12-21T11:35:48.244564"
     },
     "biddeford": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.196481"
+      "completed_at": "2026-12-21T11:35:48.183832"
     },
     "saco": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.247108"
+      "completed_at": "2026-12-21T11:35:48.469508"
     },
     "old_orchard_beach": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.216252"
+      "completed_at": "2026-12-21T11:35:48.404239"
     },
     "scarborough": {
       "status": "complete",
       "listings_found": 0,
-      "completed_at": "2026-12-14T11:38:42.446687"
+      "completed_at": "2026-12-21T11:35:48.411398"
     }
   },
-  "last_run": "2026-12-14T11:44:11.689163",
+  "last_run": "2026-12-21T11:40:35.226786",
   "created_at": "2026-04-16T01:12:00.608461"
 }
