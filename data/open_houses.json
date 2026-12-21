@@ -1,25 +1,7 @@
 {
-  "generated_at": "2026-12-18T10:36:26.746438+00:00",
+  "generated_at": "2026-12-21T11:01:08.485947+00:00",
   "min_list_price": 1000000,
   "open_houses": [
-    {
-      "address": "15 Isle Ave Avenue, #102",
-      "card_open_house_text": [
-        "Open House: Sun. 11:00am-1:00pm"
-      ],
-      "city": "Saco",
-      "detail_url": "https://mainelistings.com/listings/ME/Saco/04072/10376/15-isle-ave-avenue-102-saco-me-04072/840806786",
-      "list_price": 1599000,
-      "listing_id": "840806786",
-      "listing_office": "Forge Real Estate",
-      "windows": [
-        {
-          "end": "2026-12-20T18:00:00+00:00",
-          "start": "2026-12-20T16:00:00+00:00",
-          "type": "Public"
-        }
-      ]
-    },
     {
       "address": "7 Harbor Woods, #7",
       "card_open_house_text": [
@@ -57,24 +39,6 @@
       "windows": []
     },
     {
-      "address": "133 Daly Drive",
-      "card_open_house_text": [
-        "Open House: Sat. 11:00am-1:00pm"
-      ],
-      "city": "Old Orchard Beach",
-      "detail_url": "https://mainelistings.com/listings/ME/Old-Orchard-Beach/04064/10376/133-daly-drive-old-orchard-beach-me-04064/840289901",
-      "list_price": 1250000,
-      "listing_id": "840289901",
-      "listing_office": "Portside Real Estate Group, LLC",
-      "windows": [
-        {
-          "end": "2026-12-19T18:00:00+00:00",
-          "start": "2026-12-19T16:00:00+00:00",
-          "type": "Public"
-        }
-      ]
-    },
-    {
       "address": "2 Harbor Woods, #2",
       "card_open_house_text": [
         "Open House: Sun. 11:00am-1:00pm"
@@ -85,27 +49,9 @@
       "listing_id": "749280760",
       "listing_office": "Green & Co Development",
       "windows": []
-    },
-    {
-      "address": "19 Bridge Street, #2",
-      "card_open_house_text": [
-        "Open House: Sat. 10:30am-12:30pm"
-      ],
-      "city": "Kittery",
-      "detail_url": "https://mainelistings.com/listings/ME/Kittery/03904/10376/19-bridge-street-2-kittery-me-03904/855254174",
-      "list_price": 1150000,
-      "listing_id": "855254174",
-      "listing_office": "Portside Real Estate Group, LLC",
-      "windows": [
-        {
-          "end": "2026-12-19T17:30:00+00:00",
-          "start": "2026-12-19T15:30:00+00:00",
-          "type": "Public"
-        }
-      ]
     }
   ],
-  "run_id": "50274369651-1",
+  "run_id": "50778641153-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
@@ -122,7 +68,7 @@
       "status": "complete"
     },
     "Kittery": {
-      "count": 1,
+      "count": 0,
       "status": "complete"
     },
     "Ogunquit": {
@@ -130,11 +76,11 @@
       "status": "complete"
     },
     "Old Orchard Beach": {
-      "count": 1,
+      "count": 0,
       "status": "complete"
     },
     "Saco": {
-      "count": 1,
+      "count": 0,
       "status": "complete"
     },
     "Scarborough": {
