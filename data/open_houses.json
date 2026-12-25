@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:02:35.773447+00:00",
+  "generated_at": "2026-12-25T10:39:17.928561+00:00",
   "min_list_price": 1000000,
   "open_houses": [
     {
@@ -51,7 +51,7 @@
       "windows": []
     }
   ],
-  "run_id": "51563873848-1",
+  "run_id": "51769076352-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
