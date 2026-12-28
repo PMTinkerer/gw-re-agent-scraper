@@ -38,3 +38,10 @@ data/maine_enrichment_log.txt
 # IDE settings
 .vscode/
 .idea/
+
+# Local credentials and agent handoff notes
+HANDOFF_PROMPT.md
+.env.*
+!.env.example
+!.env.sample
+!.env.template
