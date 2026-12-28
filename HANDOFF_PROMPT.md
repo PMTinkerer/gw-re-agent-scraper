@@ -59,7 +59,7 @@ Verify:
 
 Once small batch passes:
 ```bash
-export FIRECRAWL_API_KEY=fc-4a9c5da66d8b4eacb4b6b453b3497941
+export FIRECRAWL_API_KEY=<REDACTED>
 nohup python3 -m src.maine_main --enrich --batch-size 11000 --workers 25 >> data/maine_enrichment_log.txt 2>&1 &
 ```
 
