@@ -1,6 +1,6 @@
 # Maine MLS Agent Leaderboard -- Southern Coastal Maine
-_Generated: 2026-12-21 11:40 UTC | Source: MaineListings.com (MREIS MLS) | Date range: 2011-02-23 to 2026-12-18_
-_Enriched: 17,390 / 17,393 closed transactions | Listing agent: 17,393 | Buyer agent: 17,383_
+_Generated: 2026-12-28 11:38 UTC | Source: MaineListings.com (MREIS MLS) | Date range: 2011-02-23 to 2026-12-23_
+_Enriched: 17,422 / 17,425 closed transactions | Listing agent: 17,425 | Buyer agent: 17,415_
 
 > Unique to MLS data: every transaction includes both listing and buyer agent, so buyer-side performance is visible.
 
@@ -8,11 +8,11 @@ _Enriched: 17,390 / 17,393 closed transactions | Listing agent: 17,393 | Buyer a
 
 | Rank | Agent | Office | Total | List | Buy | Volume | Avg | Primary Towns | Most Recent |
 |------|-------|--------|-------|------|-----|--------|-----|---------------|-------------|
-| 1 | Troy Williams | Keller Williams Coastal and Lakes & Mountains Realty | 667 | 263 | 404 | $531.1M | $796K | York, Kittery, Wells | 2026-12-18 |
-| 2 | Pamela Moody-Maxon | Moody Maxon Real Estate | 359 | 194 | 165 | $138.0M | $384K | Wells, Kennebunk, Ogunquit | 2026-11-25 |
+| 1 | Troy Williams | Keller Williams Coastal and Lakes & Mountains Realty | 668 | 264 | 404 | $531.5M | $796K | York, Kittery, Wells | 2026-12-18 |
+| 2 | Pamela Moody-Maxon | Moody Maxon Real Estate | 362 | 196 | 166 | $138.7M | $383K | Wells, Kennebunk, Ogunquit | 2026-12-21 |
 | 3 | Donald Wunder | RE/MAX Realty One | 354 | 202 | 152 | $284.4M | $803K | Ogunquit, York, Wells | 2026-10-02 |
 | 4 | Carrie Scovi Amy Foley | Signature Homes Real Estate Group, LLC | 262 | 174 | 88 | $127.9M | $488K | Scarborough, Biddeford, Kennebunk | 2026-12-15 |
-| 5 | Scott Townsend | Keller Williams Realty | 243 | 87 | 156 | $182.2M | $750K | Scarborough, Old Orchard Beach, Saco | 2026-12-04 |
+| 5 | Scott Townsend | Keller Williams Realty | 246 | 88 | 158 | $185.5M | $754K | Scarborough, Old Orchard Beach, Saco | 2026-12-22 |
 | 6 | Nancy Moreshead | Best Maine Beach Properties | 239 | 110 | 129 | $117.1M | $490K | Old Orchard Beach, Saco, Scarborough | 2026-10-30 |
 | 7 | Janna Syrene | Bean Group | 222 | 92 | 130 | $141.9M | $639K | Wells, York, Kittery | 2026-11-23 |
 | 8 | Victoria Benenti | Pack Maynard and Associates | 216 | 113 | 103 | $235.4M | $1.1M | Kennebunkport, Kennebunk, Biddeford | 2026-10-09 |
@@ -28,24 +28,24 @@ _Enriched: 17,390 / 17,393 closed transactions | Listing agent: 17,393 | Buyer a
 | 18 | Cynthia Dubois-Cote | Keller Williams Realty | 131 | 92 | 39 | $55.7M | $425K | Biddeford, Saco, Old Orchard Beach | 2026-08-14 |
 | 19 | Angela Adrien | Heart & Home Realty | 129 | 125 | 4 | $69.6M | $539K | Wells, Saco, Biddeford | 2026-10-30 |
 | 20 | Elise Wyman | Pack Maynard and Associates | 126 | 43 | 83 | $130.8M | $1.0M | Kennebunk, Kennebunkport, Biddeford | 2026-12-04 |
-| 21 | Bridgette Vermette | Keller Williams Realty | 126 | 85 | 41 | $78.8M | $625K | Scarborough, Old Orchard Beach, Saco | 2025-09-12 |
-| 22 | Sandra Murray | Keller Williams Realty | 125 | 88 | 37 | $169.3M | $1.4M | Saco, Old Orchard Beach, Scarborough | 2026-11-30 |
-| 23 | Lorilyn Barrett | Coldwell Banker Yorke Realty | 125 | 84 | 41 | $79.0M | $632K | Wells, York, Kittery | 2026-11-30 |
+| 21 | Lorilyn Barrett | Coldwell Banker Yorke Realty | 126 | 84 | 42 | $79.1M | $628K | Wells, York, Kittery | 2026-12-14 |
+| 22 | Bridgette Vermette | Keller Williams Realty | 126 | 85 | 41 | $78.8M | $625K | Scarborough, Old Orchard Beach, Saco | 2025-09-12 |
+| 23 | Sandra Murray | Keller Williams Realty | 125 | 88 | 37 | $169.3M | $1.4M | Saco, Old Orchard Beach, Scarborough | 2026-11-30 |
 | 24 | Pamela Gray | RE/MAX Shoreline | 125 | 90 | 35 | $45.9M | $367K | Kittery, York | 2026-04-30 |
 | 25 | Heidi Maynard | Pack Maynard and Associates | 121 | 30 | 91 | $112.1M | $927K | Kennebunkport, Kennebunk, Biddeford | 2025-05-21 |
 | 26 | Rebecca Bassett | Kennebunk Beach Realty | 116 | 11 | 105 | $73.4M | $633K | Kennebunk, Kennebunkport, Wells | 2026-10-30 |
-| 27 | Nola Cady | Keller Williams Coastal and Lakes & Mountains Realty | 114 | 68 | 46 | $74.6M | $654K | York, Kittery, Wells | 2026-12-03 |
-| 28 | Jonathan Safford | Better Homes & Gardens Real Estate/The Masiello Group | 114 | 60 | 54 | $59.2M | $519K | Saco, Old Orchard Beach, Biddeford | 2026-12-11 |
-| 29 | Gregory Clou Christina Connell | Berkshire Hathaway HomeServices Verani Realty | 114 | 78 | 36 | $53.1M | $466K | Old Orchard Beach, Saco, Biddeford | 2026-08-04 |
-| 30 | Jeffrey Jellison | CENTURY 21 Atlantic Realty | 113 | 82 | 31 | $87.4M | $773K | York, Kittery, Ogunquit | 2026-09-28 |
+| 27 | Jeffrey Jellison | CENTURY 21 Atlantic Realty | 114 | 83 | 31 | $88.0M | $772K | York, Kittery, Ogunquit | 2026-12-17 |
+| 28 | Nola Cady | Keller Williams Coastal and Lakes & Mountains Realty | 114 | 68 | 46 | $74.6M | $654K | York, Kittery, Wells | 2026-12-03 |
+| 29 | Jonathan Safford | Better Homes & Gardens Real Estate/The Masiello Group | 114 | 60 | 54 | $59.2M | $519K | Saco, Old Orchard Beach, Biddeford | 2026-12-11 |
+| 30 | Gregory Clou Christina Connell | Berkshire Hathaway HomeServices Verani Realty | 114 | 78 | 36 | $53.1M | $466K | Old Orchard Beach, Saco, Biddeford | 2026-08-04 |
 
 ## Top 30 Listing-Side Agents by Sides
 
 | Rank | Agent | Office | Sides | Volume | Avg | $500K+ | Primary Towns | Most Recent |
 |------|-------|--------|-------|--------|-----|--------|---------------|-------------|
-| 1 | Troy Williams | Keller Williams Coastal and Lakes & Mountains Realty | 263 | $224.9M | $855K | 195 | York, Kittery, Wells | 2026-12-18 |
+| 1 | Troy Williams | Keller Williams Coastal and Lakes & Mountains Realty | 264 | $225.4M | $854K | 195 | York, Kittery, Wells | 2026-12-18 |
 | 2 | Donald Wunder | RE/MAX Realty One | 202 | $157.8M | $781K | 141 | Ogunquit, York, Wells | 2026-10-02 |
-| 3 | Pamela Moody-Maxon | Moody Maxon Real Estate | 194 | $75.1M | $387K | 64 | Wells, Ogunquit, Kennebunk | 2026-11-25 |
+| 3 | Pamela Moody-Maxon | Moody Maxon Real Estate | 196 | $75.7M | $386K | 65 | Wells, Ogunquit, Kennebunk | 2026-12-21 |
 | 4 | Carrie Scovi Amy Foley | Signature Homes Real Estate Group, LLC | 174 | $86.8M | $499K | 68 | Scarborough, Kennebunk, Biddeford | 2026-12-15 |
 | 5 | Corey Tracy | Pack Maynard and Associates | 158 | $179.2M | $1.1M | 122 | Kennebunkport, Kennebunk, Biddeford | 2024-12-02 |
 | 6 | Grainne Archer | Portside Real Estate Group | 153 | $105.8M | $692K | 92 | Kennebunk, Kennebunkport, Wells | 2026-09-11 |
@@ -59,17 +59,17 @@ _Enriched: 17,390 / 17,393 closed transactions | Listing agent: 17,393 | Buyer a
 | 14 | Cynthia Dubois-Cote | Keller Williams Realty | 92 | $36.0M | $391K | 21 | Biddeford, Saco, Old Orchard Beach | 2026-05-13 |
 | 15 | Pamela Gray | RE/MAX Shoreline | 90 | $34.7M | $386K | 23 | Kittery, York | 2026-04-30 |
 | 16 | Sandra Murray | Keller Williams Realty | 88 | $107.2M | $1.2M | 79 | Saco, Old Orchard Beach, Scarborough | 2026-11-30 |
-| 17 | Jason Saphire | www.HomeZu.com | 88 | $48.6M | $552K | 40 | Kittery, Old Orchard Beach, Scarborough | 2026-06-02 |
-| 18 | Stephen Erickson | Bean Group | 88 | $35.8M | $407K | 19 | Old Orchard Beach, Saco, Biddeford | 2023-10-06 |
-| 19 | Scott Townsend | Keller Williams Realty | 87 | $70.8M | $814K | 63 | Scarborough, Old Orchard Beach, Saco | 2026-12-04 |
+| 17 | Scott Townsend | Keller Williams Realty | 88 | $72.3M | $822K | 64 | Scarborough, Old Orchard Beach, Saco | 2026-12-21 |
+| 18 | Jason Saphire | www.HomeZu.com | 88 | $48.6M | $552K | 40 | Kittery, Old Orchard Beach, Scarborough | 2026-06-02 |
+| 19 | Stephen Erickson | Bean Group | 88 | $35.8M | $407K | 19 | Old Orchard Beach, Saco, Biddeford | 2023-10-06 |
 | 20 | Bridgette Vermette | Keller Williams Realty | 85 | $56.3M | $662K | 63 | Scarborough, Saco, Old Orchard Beach | 2024-08-29 |
 | 21 | Lorilyn Barrett | Coldwell Banker Yorke Realty | 84 | $53.2M | $633K | 62 | Wells, York, Kittery | 2026-11-30 |
-| 22 | Jeffrey Jellison | CENTURY 21 Atlantic Realty | 82 | $66.6M | $813K | 61 | York, Kittery, Wells | 2026-09-28 |
+| 22 | Jeffrey Jellison | CENTURY 21 Atlantic Realty | 83 | $67.2M | $810K | 62 | York, Kittery, Wells | 2026-12-17 |
 | 23 | Gregory Clou Christina Connell | Berkshire Hathaway HomeServices Verani Realty | 78 | $36.0M | $461K | 33 | Old Orchard Beach, Saco, Biddeford | 2026-08-04 |
 | 24 | Abigail Douris | RE/MAX Realty One | 77 | $60.4M | $784K | 43 | Kittery, York, Ogunquit | 2026-12-11 |
-| 25 | Helen Curry | Kennebunk Beach Realty | 74 | $42.0M | $568K | 35 | Kennebunkport, Kennebunk, Wells | 2026-11-04 |
-| 26 | David Trottier | Realty Sales Inc | 74 | $32.4M | $438K | 18 | Biddeford, Saco, Kennebunk | 2026-09-15 |
-| 27 | Deja Lett | Keller Williams Realty | 74 | $28.8M | $389K | 18 | Old Orchard Beach, Saco, Biddeford | 2026-12-10 |
+| 25 | Deja Lett | Keller Williams Realty | 75 | $29.2M | $390K | 18 | Old Orchard Beach, Saco, Biddeford | 2026-12-22 |
+| 26 | Helen Curry | Kennebunk Beach Realty | 74 | $42.0M | $568K | 35 | Kennebunkport, Kennebunk, Wells | 2026-11-04 |
+| 27 | David Trottier | Realty Sales Inc | 74 | $32.4M | $438K | 18 | Biddeford, Saco, Kennebunk | 2026-09-15 |
 | 28 | Gail Bergeron | The Aland Realty Group, LLC | 72 | $50.3M | $699K | 41 | Ogunquit, Wells, York | 2026-12-01 |
 | 29 | Anne McPheeters | OceanView Properties, Inc. | 70 | $103.9M | $1.5M | 64 | Biddeford, Kennebunkport, Saco | 2026-08-06 |
 | 30 | Jessica Girard | Pack Maynard and Associates | 70 | $64.8M | $925K | 49 | Kennebunk, Kennebunkport, York | 2026-11-16 |
@@ -79,8 +79,8 @@ _Enriched: 17,390 / 17,393 closed transactions | Listing agent: 17,393 | Buyer a
 | Rank | Agent | Office | Sides | Volume | Avg | $500K+ | Primary Towns | Most Recent |
 |------|-------|--------|-------|--------|-----|--------|---------------|-------------|
 | 1 | Troy Williams | Keller Williams Coastal and Lakes & Mountains Realty | 404 | $306.2M | $758K | 253 | York, Kittery, Wells | 2026-11-30 |
-| 2 | Pamela Moody-Maxon | Moody Maxon Real Estate | 165 | $62.9M | $381K | 54 | Wells, Kennebunk, Ogunquit | 2026-11-25 |
-| 3 | Scott Townsend | Keller Williams Realty | 156 | $111.4M | $714K | 104 | Scarborough, Old Orchard Beach, Saco | 2026-11-20 |
+| 2 | Pamela Moody-Maxon | Moody Maxon Real Estate | 166 | $62.9M | $379K | 54 | Wells, Kennebunk, Ogunquit | 2026-12-21 |
+| 3 | Scott Townsend | Keller Williams Realty | 158 | $113.2M | $717K | 105 | Scarborough, Old Orchard Beach, Saco | 2026-12-22 |
 | 4 | Donald Wunder | RE/MAX Realty One | 152 | $126.6M | $833K | 105 | Ogunquit, York, Wells | 2026-09-30 |
 | 5 | Janna Syrene | Bean Group | 130 | $94.1M | $724K | 70 | York, Wells, Kittery | 2026-11-23 |
 | 6 | Nancy Moreshead | The Real Estate Store | 129 | $63.7M | $494K | 55 | Old Orchard Beach, Saco, Scarborough | 2026-10-30 |
@@ -115,24 +115,24 @@ _Office branches kept separate (branches compete with each other)._
 
 | Rank | Brokerage | Sides | Agents | Volume | Avg | Top Agents |
 |------|-----------|-------|--------|--------|-----|------------|
-| 1 | Keller Williams Realty | 3614 | 392 | $2116.2M | $586K | Scott Townsend, Jeffrey Mateja, Cynthia Dubois-Cote |
-| 2 | Coldwell Banker Realty | 2659 | 293 | $1352.9M | $509K | Julie Barros, Catherine Bame, Margaret Mailman |
-| 3 | Keller Williams Coastal and Lakes & Mountains Realty | 2460 | 263 | $1603.1M | $652K | Troy Williams, Heidi Hayes, Nola Cady |
-| 4 | RE/MAX Realty One | 1649 | 96 | $972.1M | $589K | Donald Wunder, Abigail Douris, Carolyn Weller |
+| 1 | Keller Williams Realty | 3622 | 392 | $2122.6M | $586K | Scott Townsend, Jeffrey Mateja, Cynthia Dubois-Cote |
+| 2 | Coldwell Banker Realty | 2667 | 294 | $1357.7M | $509K | Julie Barros, Catherine Bame, Margaret Mailman |
+| 3 | Keller Williams Coastal and Lakes & Mountains Realty | 2463 | 263 | $1604.8M | $652K | Troy Williams, Heidi Hayes, Nola Cady |
+| 4 | RE/MAX Realty One | 1653 | 96 | $973.6M | $589K | Donald Wunder, Abigail Douris, Carolyn Weller |
 | 5 | Portside Real Estate Group | 1574 | 186 | $1021.4M | $649K | Grainne Archer, Jeffrey Rioux, Rebecca Bassett |
 | 6 | Bean Group | 1510 | 253 | $697.6M | $462K | Janna Syrene, Stephen Erickson, Jeffrey Walker |
-| 7 | Pack Maynard and Associates | 1344 | 25 | $1300.1M | $967K | Victoria Benenti, Corey Tracy, Jessica Girard |
-| 8 | Better Homes & Gardens Real Estate/The Masiello Group | 1058 | 176 | $620.8M | $587K | Jonathan Safford, Peter Larochelle, Jennifer Laverdiere |
+| 7 | Pack Maynard and Associates | 1345 | 25 | $1300.9M | $967K | Victoria Benenti, Corey Tracy, Jessica Girard |
+| 8 | Better Homes & Gardens Real Estate/The Masiello Group | 1059 | 176 | $621.0M | $586K | Jonathan Safford, Peter Larochelle, Jennifer Laverdiere |
 | 9 | Anne Erwin Sotheby's International Realty | 955 | 8 | $958.6M | $1.0M | Anne Erwin Real Estate, Walter Kallenback Jr, Louise Ducharme |
-| 10 | Legacy Properties Sotheby's International Realty | 871 | 74 | $1050.7M | $1.2M | Elizabeth Coughlan, William Gaynor, Christina Stone |
-| 11 | EXP Realty | 859 | 162 | $482.3M | $561K | Roslind Anton, Janna Syrene, Kimberly Tarbox |
-| 12 | Kennebunk Beach Realty | 796 | 34 | $544.7M | $684K | Helen Curry, Denise Hodsdon, Laura Ross |
+| 10 | Legacy Properties Sotheby's International Realty | 872 | 74 | $1051.2M | $1.2M | Elizabeth Coughlan, William Gaynor, Christina Stone |
+| 11 | EXP Realty | 863 | 163 | $483.6M | $560K | Roslind Anton, Janna Syrene, Kimberly Tarbox |
+| 12 | Kennebunk Beach Realty | 797 | 34 | $545.4M | $684K | Helen Curry, Denise Hodsdon, Laura Ross |
 | 13 | Signature Homes Real Estate Group, LLC | 777 | 36 | $425.4M | $548K | Carrie Scovi Amy Foley, Carrie Scoville Amy Foley, Ashley Lutko Donna Galluzzo |
 | 14 | RE/MAX Shoreline | 768 | 74 | $406.0M | $529K | Pamela Gray, Glenn Thibodeau, Thomas Ranello |
 | 15 | Berkshire Hathaway HomeServices Verani Realty | 716 | 84 | $417.6M | $583K | Gregory Clou Christina Connell, Hylah Riley, Randal Simon |
 | 16 | The Aland Realty Group, LLC | 703 | 62 | $557.8M | $793K | Christopher Erikson, Tracy Jackson McCarty, Gail Bergeron |
-| 17 | Moody Maxon Real Estate | 357 | 1 | $137.2M | $384K | Pamela Moody-Maxon |
-| 18 | Coldwell Banker Yorke Realty | 344 | 20 | $229.7M | $668K | Lorilyn Barrett, Margaret Mitchell, Aubrie Hall |
+| 17 | Moody Maxon Real Estate | 360 | 1 | $137.9M | $383K | Pamela Moody-Maxon |
+| 18 | Coldwell Banker Yorke Realty | 345 | 20 | $229.9M | $666K | Lorilyn Barrett, Margaret Mitchell, Aubrie Hall |
 | 19 | Century 21 North East | 319 | 64 | $127.2M | $399K | David Newson, Linda Pratt, Brian Samia Gary Samia |
 | 20 | Maine Real Estate Co | 275 | 27 | $169.3M | $616K | Adam Parent, Bailey Pate, Yulia Glasgow |
 
@@ -152,9 +152,9 @@ _Office branches kept separate (branches compete with each other)._
 
 | Rank | Agent | Office | Total | List | Buy | Volume |
 |------|-------|--------|-------|------|-----|--------|
-| 1 | Troy Williams | Keller Williams Coastal and Lakes & Mountains Realty | 426 | 181 | 245 | $367.5M |
+| 1 | Troy Williams | Keller Williams Coastal and Lakes & Mountains Realty | 427 | 182 | 245 | $367.9M |
 | 2 | Heidi Hayes | Keller Williams Coastal and Lakes & Mountains Realty | 99 | 99 | 0 | $78.1M |
-| 3 | Jeffrey Jellison | CENTURY 21 Atlantic Realty | 90 | 66 | 24 | $74.6M |
+| 3 | Jeffrey Jellison | CENTURY 21 Atlantic Realty | 91 | 67 | 24 | $75.2M |
 | 4 | Tracy Jackson McCarty | The Aland Realty Group, LLC | 89 | 47 | 42 | $89.7M |
 | 5 | Nola Cady | Keller Williams Coastal and Lakes & Mountains Realty | 78 | 52 | 26 | $55.5M |
 
@@ -172,7 +172,7 @@ _Office branches kept separate (branches compete with each other)._
 
 | Rank | Agent | Office | Total | List | Buy | Volume |
 |------|-------|--------|-------|------|-----|--------|
-| 1 | Pamela Moody-Maxon | Moody Maxon Real Estate | 294 | 162 | 132 | $96.8M |
+| 1 | Pamela Moody-Maxon | Moody Maxon Real Estate | 297 | 164 | 133 | $97.5M |
 | 2 | Glenn Thibodeau | RE/MAX Shoreline | 103 | 64 | 39 | $39.0M |
 | 3 | Janna Syrene | Bean Group | 79 | 45 | 34 | $35.6M |
 | 4 | Troy Williams | Keller Williams Coastal and Lakes & Mountains Realty | 64 | 23 | 41 | $41.1M |
@@ -233,28 +233,28 @@ _Office branches kept separate (branches compete with each other)._
 | Rank | Agent | Office | Total | List | Buy | Volume |
 |------|-------|--------|-------|------|-----|--------|
 | 1 | Carrie Scovi Amy Foley | Signature Homes Real Estate Group, LLC | 211 | 149 | 62 | $103.9M |
-| 2 | Scott Townsend | Keller Williams Realty | 187 | 80 | 107 | $152.5M |
+| 2 | Scott Townsend | Keller Williams Realty | 189 | 81 | 108 | $155.6M |
 | 3 | Carrie Scoville Amy Foley | Signature Homes Real Estate Group, LLC | 137 | 93 | 44 | $79.9M |
 | 4 | Bridgette Vermette | Keller Williams Realty | 100 | 70 | 30 | $67.3M |
 | 5 | Jeffrey Walker | Bean Group | 83 | 63 | 20 | $63.9M |
 
 ## Data Summary
 
-- **Total closed transactions discovered:** 17,393
-- **Successfully enriched:** 17,390
-- **With listing agent:** 17,393
-- **With buyer agent:** 17,383
-- **Date range:** 2011-02-23 to 2026-12-18
+- **Total closed transactions discovered:** 17,425
+- **Successfully enriched:** 17,422
+- **With listing agent:** 17,425
+- **With buyer agent:** 17,415
+- **Date range:** 2011-02-23 to 2026-12-23
 - **Per-town breakdown:**
-  - Scarborough: 2,199 sales
+  - Scarborough: 2,203 sales
   - Kennebunk: 2,015 sales
-  - Saco: 1,945 sales
-  - Wells: 1,910 sales
-  - York: 1,909 sales
-  - Old Orchard Beach: 1,893 sales
-  - Kittery: 1,861 sales
-  - Biddeford: 1,593 sales
-  - Kennebunkport: 1,306 sales
+  - Saco: 1,954 sales
+  - Wells: 1,916 sales
+  - York: 1,914 sales
+  - Old Orchard Beach: 1,896 sales
+  - Kittery: 1,863 sales
+  - Biddeford: 1,595 sales
+  - Kennebunkport: 1,307 sales
   - Ogunquit: 756 sales
   - Kittery, ME: 1 sales (thin data)
   - Kennebunkport, ME: 1 sales (thin data)
