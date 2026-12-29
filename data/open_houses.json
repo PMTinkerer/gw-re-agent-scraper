@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-28T10:36:00.086721+00:00",
+  "generated_at": "2026-12-29T11:06:38.213723+00:00",
   "min_list_price": 1000000,
   "open_houses": [
+    {
+      "address": "37 Emerson Way",
+      "card_open_house_text": [
+        "Open House: Sun. 11:00am-12:30pm"
+      ],
+      "city": "Scarborough",
+      "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/37-emerson-way-scarborough-me-04074/829919884",
+      "list_price": 1599000,
+      "listing_id": "829919884",
+      "listing_office": "Real Broker",
+      "windows": []
+    },
     {
       "address": "7 Harbor Woods, #7",
       "card_open_house_text": [
@@ -12,6 +24,18 @@
       "list_price": 1450000,
       "listing_id": "841685574",
       "listing_office": "Green & Co Development",
+      "windows": []
+    },
+    {
+      "address": "33 Emerson Way",
+      "card_open_house_text": [
+        "Open House: Sun. 11:00am-12:30pm"
+      ],
+      "city": "Scarborough",
+      "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/33-emerson-way-scarborough-me-04074/839298634",
+      "list_price": 1374900,
+      "listing_id": "839298634",
+      "listing_office": "Real Broker",
       "windows": []
     },
     {
@@ -51,7 +75,7 @@
       "windows": []
     }
   ],
-  "run_id": "52274110441-1",
+  "run_id": "52499237190-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
@@ -84,7 +108,7 @@
       "status": "complete"
     },
     "Scarborough": {
-      "count": 0,
+      "count": 2,
       "status": "complete"
     },
     "Wells": {
