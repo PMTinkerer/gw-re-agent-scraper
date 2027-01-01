@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:59:02.204433+00:00",
+  "generated_at": "2027-01-01T10:59:01.524715+00:00",
   "min_list_price": 1000000,
   "open_houses": [
     {
@@ -24,6 +24,18 @@
       "list_price": 1450000,
       "listing_id": "841685574",
       "listing_office": "Green & Co Development",
+      "windows": []
+    },
+    {
+      "address": "134 Stewart Drive",
+      "card_open_house_text": [
+        "Open House: Sun. 11:00am-1:00pm"
+      ],
+      "city": "Scarborough",
+      "detail_url": "https://mainelistings.com/listings/ME/Scarborough/04074/10376/134-stewart-drive-scarborough-me-04074/739455345",
+      "list_price": 1420000,
+      "listing_id": "739455345",
+      "listing_office": "Bedard Homes and Realty",
       "windows": []
     },
     {
@@ -75,7 +87,7 @@
       "windows": []
     }
   ],
-  "run_id": "52946547358-1",
+  "run_id": "53124411615-1",
   "schema_version": 1,
   "source": "mainelistings.com open_house_end_time_after=now",
   "towns": {
@@ -108,7 +120,7 @@
       "status": "complete"
     },
     "Scarborough": {
-      "count": 2,
+      "count": 3,
       "status": "complete"
     },
     "Wells": {
